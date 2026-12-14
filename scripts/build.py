@@ -89,22 +89,27 @@ def rows(prices: dict) -> list[dict]:
                 "review_url": p.get("review_url") or "",
                 "product_id": r["product"],
             })
-    for x in out:
-        if x["plan"] not in KNOWN_PLANS:
-            print(f"warning: unknown plan {x['plan']!r} ({x['provider']}): left out of the lowest table", file=sys.stderr)
+    unknown = sorted({x["plan"] for x in out if x["plan"] not in KNOWN_PLANS})
+    if unknown:
+        sys.exit(f"unknown plan text {unknown}: add it to MONTH_TO_MONTH or KNOWN_PLANS before publishing")
     out.sort(key=lambda x: (ORDER.index(x["product_id"]) if x["product_id"] in ORDER else 99,
                             x["usd_per_month"] is None, x["usd_per_month"] or 0, x["provider"]))
     return out
 
 
+GAP_NOTES = {
+    "month-to-month price not published": "Not published by {name}",
+    "shown only after the medical intake": "Shown by {name} only after the medical intake",
+}
+
+
 def gap_label(r: dict) -> str:
-    """The site's wording for a missing price, only when its note says which gap it is."""
-    note = (r.get("note") or "").lower()
-    if "not published" in note:
-        return f"Not published by {r['provider']}"
-    if "intake" in note:
-        return f"Shown by {r['provider']} only after the medical intake"
-    return "No price recorded" + (f" ({esc(r['note'])})" if r.get("note") else "")
+    """The site's wording for a missing price, only for a note the site writes word for word."""
+    note = (r.get("note") or "").strip()
+    known = GAP_NOTES.get(note.lower())
+    if known:
+        return esc(known.format(name=r["provider"]))
+    return "No price recorded" + (f" ({esc(note)})" if note else "")
 
 
 def esc(s) -> str:
@@ -142,7 +147,7 @@ def tables(prices: dict, flat: list[dict]) -> str:
         best = min(by_drug[pid], key=lambda r: (r["usd_per_month"], r["provider"]))
         label = best["drug"] + (" (compounded, not FDA-approved)" if best["compounded_not_fda_approved"] == "yes"
                                 and "Compounded" not in best["drug"] else "")
-        lines.append(f"| {esc(label)} | {money(best['usd_per_month'])} | [{esc(best['provider'])}]({best['review_url']}) "
+        lines.append(f"| {esc(label)} | {money(best['usd_per_month'])} | [{esc(best['provider'])}](<{best['review_url']}>) "
                      f"| {best['checked_at']} | {len(by_drug[pid])} |")
     lines += [
         "",
@@ -155,7 +160,7 @@ def tables(prices: dict, flat: list[dict]) -> str:
     ]
     for r in flat:
         price = money(r["usd_per_month"]) or gap_label(r)
-        lines.append(f"| [{esc(r['provider'])}]({r['review_url']}) | {esc(r['drug'])} | {price} "
+        lines.append(f"| [{esc(r['provider'])}](<{r['review_url']}>) | {esc(r['drug'])} | {price} "
                      f"| {esc(r['dose'])} | {esc(r['plan'])} | {r['checked_at']} |")
     return "\n".join(lines)
 
@@ -174,9 +179,12 @@ def main() -> None:
     old = DATA / "prices.json"
     if old.exists():
         before = len(json.loads(old.read_bytes()).get("providers", []))
+        before_rows = len(rows(json.loads(old.read_bytes())))
         if len(prices["providers"]) < 0.8 * before:
             sys.exit(f"providers fell from {before} to {len(prices['providers'])}: refusing to overwrite")
     flat = rows(prices)
+    if old.exists() and len(flat) < 0.8 * before_rows:
+        sys.exit(f"price rows fell from {before_rows} to {len(flat)}: refusing to overwrite")
     if not flat:
         sys.exit("no price rows: refusing to overwrite")
     readme = ROOT / "README.md"

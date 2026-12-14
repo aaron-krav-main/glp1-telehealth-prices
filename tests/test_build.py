@@ -1,5 +1,6 @@
-"""python -m unittest discover tests"""
+"""python -m unittest discover tests  (self-contained: the bot rewrites data/)"""
 import copy
+import datetime as dt
 import json
 import sys
 import unittest
@@ -8,23 +9,54 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import build  # noqa: E402
 
-PRICES = json.loads((Path(__file__).resolve().parent.parent / "data/prices.json").read_text())
+BUILT = "2026-12-14"
+
+
+def fixture(checked=("2026-12-10", "2026-12-12")):
+    return {
+        "generated_on": BUILT,
+        "latest_check": max(checked),
+        "providers": [
+            {"name": f"P{i}", "review_url": f"https://priceandsource.com/glp-1/p{i}-review/",
+             "real_monthly": [{"product": "zepbound", "compounded": False, "usd": 400 + i, "dose": "15 mg",
+                               "plan": "monthly", "checked_at": d}]}
+            for i, d in enumerate(checked)
+        ],
+    }
+
+
+def day(s, n):
+    return (dt.date.fromisoformat(s) + dt.timedelta(days=n)).isoformat()
 
 
 class BuildTest(unittest.TestCase):
-    def test_build_date_alone_changes_no_table(self):
-        moved = copy.deepcopy(PRICES)
-        moved["generated_on"] = "2026-12-15"
-        self.assertEqual(build.tables(PRICES, build.rows(PRICES)), build.tables(moved, build.rows(moved)))
-        self.assertEqual(build.comparable(json.dumps(PRICES).encode(), "prices.json"),
+    def test_build_date_alone_changes_nothing(self):
+        p = fixture()
+        moved = copy.deepcopy(p)
+        moved["generated_on"] = day(BUILT, 1)
+        self.assertEqual(build.tables(p, build.rows(p)), build.tables(moved, build.rows(moved)))
+        self.assertEqual(build.comparable(json.dumps(p).encode(), "prices.json"),
                          build.comparable(json.dumps(moved).encode(), "prices.json"))
 
-    def test_gap_label_follows_the_note(self):
-        row = {"provider": "Hims", "note": "shown after the medical intake"}
-        self.assertEqual(build.gap_label(row), "Shown by Hims only after the medical intake")
+    def test_a_price_crossing_21_days_changes_the_table(self):
+        p = fixture(checked=(day(BUILT, -21), "2026-12-12"))
+        moved = copy.deepcopy(p)
+        moved["generated_on"] = day(BUILT, 1)
+        self.assertNotEqual(build.tables(p, build.rows(p)), build.tables(moved, build.rows(moved)))
+
+    def test_gap_label_only_for_known_notes(self):
         self.assertEqual(build.gap_label({"provider": "Hims", "note": "month-to-month price not published"}),
                          "Not published by Hims")
-        self.assertTrue(build.gap_label({"provider": "Hims", "note": "page blocked"}).startswith("No price recorded"))
+        self.assertEqual(build.gap_label({"provider": "Hims", "note": "shown only after the medical intake"}),
+                         "Shown by Hims only after the medical intake")
+        self.assertTrue(build.gap_label({"provider": "Hims", "note": "not published until after intake"})
+                        .startswith("No price recorded"))
+
+    def test_unknown_plan_stops_the_run(self):
+        p = fixture()
+        p["providers"][0]["real_monthly"][0]["plan"] = "month-to-month"
+        with self.assertRaises(SystemExit):
+            build.rows(p)
 
     def test_missing_compounded_flag_is_unknown(self):
         self.assertEqual(build.compounded_flag({"compounded": None}, None), "unknown")
