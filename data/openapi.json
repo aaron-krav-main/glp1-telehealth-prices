@@ -1,0 +1,301 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Price & Source open data",
+    "version": "1.0.0",
+    "description": "Prices and company facts shown on the site, read-only, with the source and check date of every value. General information, not medical advice."
+  },
+  "servers": [
+    {
+      "url": "https://priceandsource.com"
+    }
+  ],
+  "paths": {
+    "/api/public/prices.json": {
+      "get": {
+        "summary": "Every price shown on the site, by price key",
+        "responses": {
+          "200": {
+            "description": "Prices in USD",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "currency": {
+                      "type": "string"
+                    },
+                    "latest_check": {
+                      "type": "string",
+                      "format": "date"
+                    },
+                    "prices": {
+                      "type": "object",
+                      "description": "Keyed by the data-price-key of the page: real:<observation>, first:<observation>, upfront:<observation>, from:<provider>.",
+                      "additionalProperties": {
+                        "type": "object",
+                        "properties": {
+                          "usd": {
+                            "type": "number"
+                          },
+                          "kind": {
+                            "type": "string",
+                            "enum": [
+                              "real_monthly",
+                              "first_period",
+                              "billed_upfront",
+                              "advertised_from",
+                              "membership_fee",
+                              "regular_price",
+                              "monthly_fee",
+                              "twelve_month"
+                            ],
+                            "description": "real_monthly: the ongoing medication price of one observation plus its monthly fees on top (the highest dose on the shortest plan is the price shown as \"what you pay each month\"). first_period: what a provider charges for the first period of a plan that includes the medication. billed_upfront: the amount a plan that includes the medication bills up front. advertised_from: a provider's own headline \"from\" price, whatever it refers to. membership_fee: a membership or program fee of a row that does not include the medication (medication_included false); it is not a price of the drug. The key says which amount: real: per month, first: first period, upfront: billed up front. regular_price: the price an observation's own conditions give when its condition is not met (for example a refill bought after the window), key \"regular:\" and the observation id. monthly_fee: the membership or other monthly fee an observation adds on top of its medication price; it is already part of that observation's real_monthly. Key \"fee:\" and the observation id. twelve_month: the total of 12 monthly fills of one product at one provider (key \"year:<option>:<product>:<plan>\", \":low\" for the year at the lowest published dose): the first fill at its first-period price, each fill at one observation's monthly price plus its monthly fees; one price at every dose where the provider states one, otherwise the label's dose escalation for a brand-name drug (one step per fill, up to the label's maximum) or the highest published dose for a compounded drug. \"parts\" lists the observations summed; checked_at is the oldest of them."
+                          },
+                          "checked_at": {
+                            "type": "string",
+                            "format": "date"
+                          },
+                          "provider": {
+                            "type": "string"
+                          },
+                          "product": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "source_url": {
+                            "type": "string",
+                            "format": "uri"
+                          }
+                        },
+                        "required": [
+                          "usd",
+                          "kind",
+                          "checked_at",
+                          "provider"
+                        ]
+                      }
+                    },
+                    "providers": {
+                      "type": "array",
+                      "items": {
+                        "type": "object"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/public/companies.json": {
+      "get": {
+        "summary": "Companies behind the providers: legal entity, pharmacies, states, FDA letters (each with kind: warning, in the FDA warning-letter database, or untitled, a lighter notice)",
+        "responses": {
+          "200": {
+            "description": "Companies, each fact with source and date",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "companies": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "name": {
+                            "type": "string"
+                          },
+                          "legal_entity": {
+                            "type": "object",
+                            "properties": {
+                              "value": {},
+                              "status": {
+                                "type": "string",
+                                "enum": [
+                                  "filled",
+                                  "not_published",
+                                  "not_readable_without_intake",
+                                  "blocked_automation",
+                                  "not_applicable",
+                                  "conflict"
+                                ]
+                              },
+                              "source_url": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "checked_at": {
+                                "type": "string",
+                                "format": "date"
+                              },
+                              "quote": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "read_method": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              }
+                            },
+                            "required": [
+                              "status",
+                              "checked_at"
+                            ]
+                          },
+                          "pharmacies": {
+                            "type": "object",
+                            "properties": {
+                              "value": {},
+                              "status": {
+                                "type": "string",
+                                "enum": [
+                                  "filled",
+                                  "not_published",
+                                  "not_readable_without_intake",
+                                  "blocked_automation",
+                                  "not_applicable",
+                                  "conflict"
+                                ]
+                              },
+                              "source_url": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "checked_at": {
+                                "type": "string",
+                                "format": "date"
+                              },
+                              "quote": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "read_method": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              }
+                            },
+                            "required": [
+                              "status",
+                              "checked_at"
+                            ]
+                          },
+                          "states": {
+                            "type": "object",
+                            "properties": {
+                              "value": {},
+                              "status": {
+                                "type": "string",
+                                "enum": [
+                                  "filled",
+                                  "not_published",
+                                  "not_readable_without_intake",
+                                  "blocked_automation",
+                                  "not_applicable",
+                                  "conflict"
+                                ]
+                              },
+                              "source_url": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "checked_at": {
+                                "type": "string",
+                                "format": "date"
+                              },
+                              "quote": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "read_method": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              }
+                            },
+                            "required": [
+                              "status",
+                              "checked_at"
+                            ]
+                          },
+                          "fda_letters": {
+                            "type": "object",
+                            "properties": {
+                              "value": {},
+                              "status": {
+                                "type": "string",
+                                "enum": [
+                                  "filled",
+                                  "not_published",
+                                  "not_readable_without_intake",
+                                  "blocked_automation",
+                                  "not_applicable",
+                                  "conflict"
+                                ]
+                              },
+                              "source_url": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "checked_at": {
+                                "type": "string",
+                                "format": "date"
+                              },
+                              "quote": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "read_method": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              }
+                            },
+                            "required": [
+                              "status",
+                              "checked_at"
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

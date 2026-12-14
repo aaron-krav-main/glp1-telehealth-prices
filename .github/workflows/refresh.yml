@@ -1,0 +1,25 @@
+name: refresh data
+on:
+  schedule:
+    - cron: '45 4 * * *' # daily, after the site's nightly rebuild (03:17 UTC)
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/build.py
+      - name: commit if the data changed
+        run: |
+          git config user.name "price-and-source-bot"
+          git config user.email "contact@priceandsource.com"
+          git add -A data README.md
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          check=$(python -c "import json;print(json.load(open('data/prices.json'))['latest_check'])")
+          git commit -m "data: prices as checked up to $check"
+          git push

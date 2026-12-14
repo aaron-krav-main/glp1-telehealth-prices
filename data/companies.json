@@ -1,0 +1,2004 @@
+{
+  "site": "Price & Source",
+  "url": "https://priceandsource.com",
+  "latest_check": "2026-12-14",
+  "companies": [
+    {
+      "id": "arbor",
+      "name": "Arbor Health",
+      "legal_entity": {
+        "value": "Harbor Health Inc.",
+        "status": "filled",
+        "source_url": "https://startarbor.com/terms",
+        "checked_at": "2026-12-10",
+        "quote": "Harbor Health Inc. d/b/a Arbor",
+        "read_method": "http",
+        "note": "Terms \"Last Updated : 11.29.26\": \"a Delaware corporation\", principal place of business \"8 The Green # 25407 Dover DE 19901\". The site footer and the payment consent name the same company. Telehealth consultations are provided through the partner medical group MD Integrations (site footer). The older domain visitharbor.com now redirects to startarbor.com (checked 2026-12-10)."
+      },
+      "parent_or_owner": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://startarbor.com/terms",
+        "checked_at": "2026-12-10",
+        "quote": null,
+        "read_method": "http"
+      },
+      "pharmacies": {
+        "value": [
+          {
+            "name": "Southend Pharmacy",
+            "type": "503A compounding pharmacy",
+            "location": "Houston, TX"
+          }
+        ],
+        "status": "filled",
+        "source_url": "https://startarbor.com/",
+        "checked_at": "2026-12-10",
+        "quote": "We work with licensed US 503A partner compounding pharmacies, Southend Pharmacy and RxRoute",
+        "read_method": "http",
+        "note": "Home page FAQ \"What pharmacy fills my prescription?\": \"Which one fills your prescription depends on your state and availability\". RxRoute is not recorded as a pharmacy: its own site says \"RxRoute LLC is not a pharmacy and does not dispense prescription medications. Prescriptions are dispensed by U.S.-licensed pharmacies in the RxRoute network.\" (https://rxroute.com/, read 2026-12-10), so an order routed through RxRoute is filled by a pharmacy Arbor does not name. Southend Pharmacy: AP MAX Incorporated, Houston, TX (NPI 1619255767). Contradiction: the semaglutide and tirzepatide pages say \"503A and 503B Certified Pharmacies\" and \"503A and 503B certified pharmacies on every order\" (https://startarbor.com/semaglutide)."
+      },
+      "states": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://startarbor.com/faq",
+        "checked_at": "2026-12-10",
+        "quote": "Arbor is currently available across the United States in every state where compounded GLP-1 prescribing through telehealth is legally permitted under 503A pharmacy oversight.",
+        "read_method": "http",
+        "note": "No list of states. The terms say \"Arbor makes no representation that the Services are available in every state\" (https://startarbor.com/terms)."
+      },
+      "fda_letters": {
+        "value": [
+          {
+            "date": "2026-11-24",
+            "subject": "False & Misleading Claims/Misbranded (Telehealth)",
+            "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/harbor-736498-11242026",
+            "addressed_to": "Harbor",
+            "kind": "warning"
+          }
+        ],
+        "status": "filled",
+        "source_url": "https://www.fda.gov/datatables/views/ajax?search_api_fulltext=Harbor%20Health&length=100&start=0&view_display_id=warning_letter_solr_block&view_name=warning_letter_solr_index",
+        "checked_at": "2026-12-10",
+        "quote": "Harbor | False & Misleading Claims/Misbranded (Telehealth)",
+        "read_method": "api",
+        "note": "Letter MARCS-CMS 736498, posted 12/08/2026, no close-out shown. Addressed \"To Harbor\" at \"8 The Green #25407, Dover, DE 19901\", the same address as Arbor's terms; about the website https://visitharbor.com reviewed in June 2026, which now redirects to startarbor.com. Claims cited: \"Clinically proven for weight loss.\" and \"A proven GLP-1 program...\" for compounded semaglutide. On 2026-12-10 https://startarbor.com/semaglutide still says \"A proven GLP-1 program built for gradual, consistent progress\". Other queries: \"Arbor Health\" 2 rows and \"Arbor\" 4 rows, all unrelated (Xoran Technologies, Watershed Wellness, Pacific BioLogic, Pharmacy Solutions); \"startarbor\" 0. \"Harbor Health\" 106 rows, only this one is Arbor."
+      },
+      "providers": [
+        {
+          "id": "arbor",
+          "name": "Arbor Health",
+          "kind": "telehealth",
+          "review_url": "https://priceandsource.com/glp-1/arbor-review/"
+        }
+      ]
+    },
+    {
+      "id": "bmimd",
+      "name": "bmiMD",
+      "legal_entity": {
+        "value": "Medccm, Inc.",
+        "status": "filled",
+        "source_url": "https://www.bmimd.com/terms-of-use/",
+        "checked_at": "2026-12-09",
+        "quote": "a legally binding agreement between you and Medccm, Inc., doing business as bmiMD",
+        "read_method": "firecrawl",
+        "note": "Same entity and address (420 Lexington Ave, Suite 1402, New York, NY 10170) in the Refund and Cancellation Policy and the Privacy Policy (both last updated October 15, 2026)."
+      },
+      "parent_or_owner": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://www.bmimd.com/terms-of-use/",
+        "checked_at": "2026-12-09",
+        "quote": null,
+        "read_method": "firecrawl"
+      },
+      "pharmacies": {
+        "value": null,
+        "status": "not_readable_without_intake",
+        "source_url": "https://www.bmimd.com/terms-of-use/",
+        "checked_at": "2026-12-09",
+        "quote": "Your treating Provider and dispensing Pharmacy are identified in your patient documents.",
+        "read_method": "firecrawl",
+        "note": "No pharmacy is named on the public pages read (home, both GLP-1 product pages, terms, refund policy, privacy policy, safety information, help center). Product pages say only \"prescription gets sent to an independent pharmacy\" and \"a state-licensed pharmacy in our network\"."
+      },
+      "states": {
+        "value": [
+          "AL",
+          "AK",
+          "AZ",
+          "AR",
+          "CA",
+          "CO",
+          "CT",
+          "DE",
+          "FL",
+          "GA",
+          "HI",
+          "ID",
+          "IL",
+          "IN",
+          "IA",
+          "KS",
+          "KY",
+          "LA",
+          "ME",
+          "MD",
+          "MA",
+          "MI",
+          "MN",
+          "MS",
+          "MO",
+          "MT",
+          "NE",
+          "NV",
+          "NH",
+          "NJ",
+          "NM",
+          "NY",
+          "NC",
+          "ND",
+          "OH",
+          "OK",
+          "OR",
+          "PA",
+          "RI",
+          "SC",
+          "SD",
+          "TN",
+          "TX",
+          "UT",
+          "VT",
+          "VA",
+          "WA",
+          "WV",
+          "WI",
+          "WY"
+        ],
+        "status": "filled",
+        "source_url": "https://www.bmimd.com/compounded-tirzepatide/",
+        "checked_at": "2026-12-09",
+        "quote": "Available in All 50 States We proudly offer telehealth services and delivery for our Compounded Tirzepatide program nationwide.",
+        "read_method": "firecrawl",
+        "note": "The compounded semaglutide page and both microdose pages say the same (\"Available in All 50 States\"); DC is not mentioned, so it is not listed. The terms say states vary by program and are listed on each program page. Conflict outside the provider's own pages: the Katalys program terms (not public) say GLP-1 is not sold in LA and MS. No bmiMD page read names any excluded state."
+      },
+      "fda_letters": {
+        "value": [],
+        "status": "filled",
+        "source_url": "https://www.fda.gov/datatables/views/ajax?search_api_fulltext=Medccm&length=100&start=0&view_display_id=warning_letter_solr_block&view_name=warning_letter_solr_index&draw=1",
+        "checked_at": "2026-12-09",
+        "quote": "FDA warning-letter index API returned 0 matching letters for: bmiMD; Medccm; MEDCCM INC; bmimd.com; research file research/06-data/data/fda_match_to_providers.json (pulled 2026-11-23) lists 0 letters for bmimd",
+        "read_method": "api",
+        "note": "None found. The same endpoint returned 3 letters for \"Hims\" in the same session, so the query path works. Not a regulatory action and not recorded as one: a private trademark suit, Novo Nordisk A/S et al v. MEDCCM, Inc. d/b/a bmiMD, E.D.N.Y. 2:25-cv-02846, filed 2025-05-21 (docket on CourtListener and Justia)."
+      },
+      "providers": [
+        {
+          "id": "bmimd",
+          "name": "bmiMD",
+          "kind": "telehealth",
+          "review_url": "https://priceandsource.com/glp-1/bmimd-review/"
+        }
+      ]
+    },
+    {
+      "id": "bodybuilding-health",
+      "name": "Bodybuilding Health+",
+      "legal_entity": {
+        "value": "Dynamo Group LLC",
+        "status": "filled",
+        "source_url": "https://bbhealthplus.com/cancellation-refund-policy",
+        "checked_at": "2026-12-10",
+        "quote": "Bodybuilding Health+ is a patient management platform operated by Dynamo Group LLC.",
+        "read_method": "http",
+        "note": "Cancellation and refund policy \"Last Updated: November 20, 2026\"; address in every footer: 1 Town Center Road, Suite #675, Boca Raton, FL 33486. Payments are processed by CareValidate on behalf of Dynamo Group LLC. Medical services by \"independent Medical Groups\" (terms), not named."
+      },
+      "parent_or_owner": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://bbhealthplus.com/terms-of-service",
+        "checked_at": "2026-12-10",
+        "quote": null,
+        "read_method": "http",
+        "note": "The tie to Bodybuilding.com is not described: the privacy policy calls \"Bodybuilding Health+, Dynamo Group LLC, or their affiliates\" \"Bodybuilding.com\", the patient portal is care.bodybuilding.com, the logo artwork carries the line \"Powered by bodybuilding.com\", and health.bodybuilding.com redirects to bbhealthplus.com. No owner or licence is named."
+      },
+      "pharmacies": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://bbhealthplus.com/glp-1",
+        "checked_at": "2026-12-10",
+        "quote": "If approved, your medication will be filled by a partner pharmacy, unless you specify a different licensed pharmacy of your choice.",
+        "read_method": "http",
+        "note": "No pharmacy named; the pages say \"FDA-Registered Pharmacies\" and \"Compounded GLP-1 medications are prepared in U.S. pharmacies\"."
+      },
+      "states": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://bbhealthplus.com/terms-of-service",
+        "checked_at": "2026-12-10",
+        "quote": "The Services are currently available to individuals located in certain states. To see the list of current states, please contact customer service at support@bbhealthplus.com.",
+        "read_method": "http",
+        "note": "Terms section V. No list on the home, GLP-1, product, terms, refund or privacy pages."
+      },
+      "fda_letters": {
+        "value": [],
+        "status": "filled",
+        "source_url": "https://www.fda.gov/datatables/views/ajax?search_api_fulltext=Dynamo%20Group&length=100&start=0&view_display_id=warning_letter_solr_block&view_name=warning_letter_solr_index",
+        "checked_at": "2026-12-10",
+        "quote": "\"recordsFiltered\": 0",
+        "read_method": "api",
+        "note": "None found. 0 results for \"Dynamo Group\", \"bbhealthplus\"; \"Bodybuilding Health\" and \"Bodybuilding\" return one 2021 letter to an unrelated company (Umbrella)."
+      },
+      "providers": [
+        {
+          "id": "bodybuilding-health",
+          "name": "Bodybuilding Health+",
+          "kind": "telehealth",
+          "review_url": "https://priceandsource.com/glp-1/bodybuilding-health-review/"
+        }
+      ]
+    },
+    {
+      "id": "coivas",
+      "name": "Coivas",
+      "legal_entity": {
+        "value": "WellVi LLC d/b/a Coivas",
+        "status": "filled",
+        "source_url": "https://coivas.com/",
+        "checked_at": "2026-12-06",
+        "quote": "© 2026 WellVi LLC d/b/a Coivas",
+        "read_method": "http"
+      },
+      "parent_or_owner": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://www.coivas.com/terms",
+        "checked_at": "2026-12-06",
+        "quote": null,
+        "read_method": "http"
+      },
+      "pharmacies": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://www.coivas.com/terms",
+        "checked_at": "2026-12-09",
+        "quote": "Medications are dispensed by licensed, NABP-accredited pharmacies.",
+        "read_method": "firecrawl",
+        "note": "Re-read 2026-12-09: home (rendered HTML), terms (last updated July 6, 2026), privacy, treatment consent, telehealth consent. No pharmacy named. Home FAQ still says 503A."
+      },
+      "states": {
+        "value": [
+          "AL",
+          "AK",
+          "AZ",
+          "AR",
+          "CA",
+          "CO",
+          "CT",
+          "DE",
+          "FL",
+          "GA",
+          "HI",
+          "ID",
+          "IL",
+          "IN",
+          "IA",
+          "KS",
+          "KY",
+          "LA",
+          "ME",
+          "MD",
+          "MA",
+          "MI",
+          "MN",
+          "MS",
+          "MO",
+          "MT",
+          "NE",
+          "NV",
+          "NH",
+          "NJ",
+          "NM",
+          "NY",
+          "NC",
+          "ND",
+          "OH",
+          "OK",
+          "OR",
+          "PA",
+          "RI",
+          "SC",
+          "SD",
+          "TN",
+          "TX",
+          "UT",
+          "VT",
+          "VA",
+          "WA",
+          "WV",
+          "WI",
+          "WY"
+        ],
+        "status": "filled",
+        "source_url": "https://www.coivas.com/shipping-policy",
+        "checked_at": "2026-12-06",
+        "quote": "We currently ship to all U.S. states and territories.",
+        "read_method": "http",
+        "note": "Ships to all U.S. states and territories; certain states restrict specific compounded drugs; no list of restricted states"
+      },
+      "fda_letters": {
+        "value": [],
+        "status": "filled",
+        "source_url": "https://www.fda.gov/datatables/views/ajax?search_api_fulltext=Coivas&length=100&start=0&view_display_id=warning_letter_solr_block&view_name=warning_letter_solr_index&draw=1",
+        "checked_at": "2026-12-09",
+        "quote": "\"recordsFiltered\": 0 (FDA warning-letter index, queries listed in note)",
+        "read_method": "api",
+        "note": "None found."
+      },
+      "providers": [
+        {
+          "id": "coivas",
+          "name": "Coivas",
+          "kind": "telehealth",
+          "review_url": "https://priceandsource.com/glp-1/coivas-review/"
+        }
+      ]
+    },
+    {
+      "id": "collective",
+      "name": "Collective",
+      "legal_entity": {
+        "value": "Health For Everyone Inc. d/b/a CollectiveOS",
+        "status": "filled",
+        "source_url": "https://www.collective.org/legal/terms-of-use",
+        "checked_at": "2026-12-11",
+        "quote": "Health For Everyone Inc. d/b/a CollectiveOS",
+        "read_method": "http",
+        "note": "Terms of Use \"Version 2026-11-19\". Footer of the offer page: \"Health for Everyone Inc. d/b/a CollectiveOS, 1940 Fountain View Dr, PMB 3077, Houston, TX 77057\" (a mailbox address, \"PMB\"). The brand on the site is \"Collective\" and the footer copyright reads \"CollectiveOS\". State of incorporation not stated; the terms name Delaware courts for disputes only."
+      },
+      "parent_or_owner": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://www.collective.org/holistic-weight-loss",
+        "checked_at": "2026-12-11",
+        "quote": null,
+        "read_method": "http",
+        "note": "The page says \"Brought to you by the founder of Thrive Market\" and names Gunnar Lovelace as \"Collective CEO and founder of Thrive Market\". That names a founder, not a parent company; no ownership statement found, so nothing recorded."
+      },
+      "pharmacies": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://www.collective.org/holistic-weight-loss",
+        "checked_at": "2026-12-11",
+        "quote": "filled by a state-licensed U.S. pharmacy | one of our pharmacy partners",
+        "read_method": "http",
+        "note": "No pharmacy is named on the offer page, terms or privacy policy (read 2026-12-11). Terms section 5 says a prescription may be filled \"at any pharmacy of your choice\", while the FAQ says the order \"is automatically sent to one of our pharmacy partners\". The class (503A or 503B) is not stated. Medical group named in the privacy policy: \"MDIntegrations and its network of independent medical groups\"."
+      },
+      "states": {
+        "value": [
+          "AK",
+          "AZ",
+          "AR",
+          "CO",
+          "CT",
+          "DE",
+          "FL",
+          "GA",
+          "HI",
+          "ID",
+          "IL",
+          "IN",
+          "IA",
+          "KS",
+          "KY",
+          "ME",
+          "MD",
+          "MA",
+          "MI",
+          "MN",
+          "MO",
+          "MT",
+          "NE",
+          "NV",
+          "NH",
+          "NJ",
+          "NM",
+          "NY",
+          "NC",
+          "ND",
+          "OH",
+          "OK",
+          "OR",
+          "PA",
+          "RI",
+          "SC",
+          "SD",
+          "TN",
+          "TX",
+          "UT",
+          "VT",
+          "VA",
+          "WV",
+          "WI",
+          "WY"
+        ],
+        "status": "filled",
+        "source_url": "https://www.collective.org/holistic-weight-loss",
+        "checked_at": "2026-12-11",
+        "quote": "Collective is currently available in 45 states | Alabama, California, Louisiana, Mississippi, and Washington",
+        "read_method": "http",
+        "note": "Value is the 50 states minus the five the FAQ lists as not yet served (AL, CA, LA, MS, WA). DC is not mentioned."
+      },
+      "fda_letters": {
+        "value": [],
+        "status": "filled",
+        "source_url": "https://www.fda.gov/datatables/views/ajax?search_api_fulltext=Health%20For%20Everyone&length=100&start=0&view_display_id=warning_letter_solr_block&view_name=warning_letter_solr_index",
+        "checked_at": "2026-12-11",
+        "quote": null,
+        "read_method": "api",
+        "note": "None found. FDA warning-letter index searched 2026-12-11 for \"Collective\", \"CollectiveOS\", \"Health For Everyone\", \"Everyone Inc\", \"collective.org\", \"MDIntegrations\" and \"MD Integrations\": no addressee is Collective, CollectiveOS, Health For Everyone Inc. or MDIntegrations (the index matches single words loosely, so each hit was checked by addressee). Untitled letters (PDFs outside this index) not searched. The same endpoint returns letters for other terms in the session, so the query path works."
+      },
+      "providers": [
+        {
+          "id": "collective",
+          "name": "Collective",
+          "kind": "telehealth",
+          "review_url": "https://priceandsource.com/glp-1/collective-review/"
+        }
+      ]
+    },
+    {
+      "id": "coreage",
+      "name": "CoreAge Rx",
+      "legal_entity": {
+        "value": "DSO Fine Shrimp LLC",
+        "status": "filled",
+        "source_url": "https://www.coreagerx.com/terms",
+        "checked_at": "2026-12-09",
+        "quote": "operated by or on behalf of DSO Fine Shrimp LLC DBA Coreagerx",
+        "read_method": "http",
+        "note": "Terms of Use \"Last Updated: Feb 02, 2026\". The privacy page gives the registered business address \"DSO Fine Shrimp LLC dba CoreAge Rx 1309 Coffeen Avenue, Suite 1200 Sheridan, WY 82801\"; BBB says that address is a commercial registered agent. Medical services are provided by \"M & D Integrations Inc d/b/a MD Integrations, MDI Medical Group P.C., and MD Integrations & Wellness Provider Group P.A.\" (site footer)."
+      },
+      "parent_or_owner": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://www.coreagerx.com/terms",
+        "checked_at": "2026-12-09",
+        "quote": null,
+        "read_method": "http"
+      },
+      "pharmacies": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://www.coreagerx.com/faq",
+        "checked_at": "2026-12-09",
+        "quote": "Your prescription will be filled by one of our trusted partner pharmacies based on your specific therapy and medication. To learn which pharmacy will handle your prescription, please contact us:",
+        "read_method": "http",
+        "note": "No dispensing pharmacy is named as such. The privacy page names \"DSO Fine Shrimp LLC DBA Coreagerx/Manifest Pharmacy\" as the program administrator for privacy requests (Manifest Pharmacy is a mail-order pharmacy in Greer, SC), and the HIPAA notice speaks of \"our pharmacy\"; neither says Manifest fills GLP-1 orders, so it is not recorded as the pharmacy. Contradiction: the terms say the patient \"has the ability to direct their prescription to any pharmacy of their choosing\", the FAQ answers \"Can I use my local pharmacy?\" with \"No, not at the moment.\""
+      },
+      "states": {
+        "value": null,
+        "status": "not_readable_without_intake",
+        "source_url": "https://www.coreagerx.com/faq",
+        "checked_at": "2026-12-09",
+        "quote": "CoreAge Rx offers service in the United States only but based on the therapy and medication being prescribed, there may be restrictions based on state. This will be disclosed and confirmed per therapy and as part of the intake process.",
+        "read_method": "http"
+      },
+      "fda_letters": {
+        "value": [],
+        "status": "filled",
+        "source_url": "https://www.fda.gov/datatables/views/ajax?search_api_fulltext=DSO%20Fine%20Shrimp&length=100&start=0&view_display_id=warning_letter_solr_block&view_name=warning_letter_solr_index",
+        "checked_at": "2026-12-09",
+        "quote": "\"recordsFiltered\": 0 (FDA warning-letter index, queries listed in note)",
+        "read_method": "api",
+        "note": "None found. 0 results for \"DSO Fine Shrimp\", \"Fine Shrimp\", \"CoreAge\", \"CoreAge Rx\", \"coreagerx\", \"coreagerx.com\". \"Core Age\" (two words) returns 21 letters, all to unrelated companies (word matches on \"core\" and \"age\", for example Dreyer's Grand Ice Cream, Elanco Animal Health)."
+      },
+      "providers": [
+        {
+          "id": "coreage",
+          "name": "CoreAge Rx",
+          "kind": "telehealth",
+          "review_url": "https://priceandsource.com/glp-1/coreage-review/"
+        }
+      ]
+    },
+    {
+      "id": "direct-meds",
+      "name": "Direct Meds",
+      "legal_entity": {
+        "value": "directmeds.com, Inc.",
+        "status": "filled",
+        "source_url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/directmedscom-inc-dba-directmeds-716822-09092025",
+        "checked_at": "2026-12-09",
+        "quote": "Recipient: directmeds.com, Inc. dba DirectMeds",
+        "read_method": "http",
+        "note": "Taken from the FDA warning letter (2025-09-09). The brand's own terms name only \"directmeds.com\" as the Company (https://directmeds.com/dm-company/terms.html), the privacy policy says \"direct-meds.com\", and the BBB profile the brand links to is \"Direct Meds LLC\" (Salt Lake City, UT, incorporated 5/6/2024 per BBB). Which entity operates the site today is not stated on the brand's pages."
+      },
+      "parent_or_owner": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://directmeds.com/dm-company/terms.html",
+        "checked_at": "2026-12-09",
+        "quote": null,
+        "read_method": "firecrawl"
+      },
+      "pharmacies": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://directmeds.com/how-directmeds-works",
+        "checked_at": "2026-12-09",
+        "quote": "Compounded by a U.S.-based 503B pharmacy. Certificate of Analysis with every batch verifying potency and purity.",
+        "read_method": "firecrawl",
+        "note": "No pharmacy is named. The brand's pages disagree on the class: /how-directmeds-works and /is-directmeds-legit say 503B outsourcing facilities; the brand's landing page /dm-glp1-z/ says \"Pharmacies are US based 503A compounding pharmacies\"; the terms say prescriptions are filled by \"licensed third-party compounding pharmacies\" that \"may vary by location and availability\"; /important-safety-information says \"The pharmacy is identified on your prescription label.\""
+      },
+      "states": {
+        "value": [
+          "AK",
+          "AL",
+          "AR",
+          "AZ",
+          "CA",
+          "CO",
+          "CT",
+          "DE",
+          "FL",
+          "GA",
+          "HI",
+          "IA",
+          "ID",
+          "IL",
+          "IN",
+          "KS",
+          "KY",
+          "MA",
+          "MD",
+          "ME",
+          "MI",
+          "MN",
+          "MO",
+          "MT",
+          "NC",
+          "ND",
+          "NE",
+          "NH",
+          "NJ",
+          "NM",
+          "NV",
+          "NY",
+          "OH",
+          "OK",
+          "OR",
+          "PA",
+          "RI",
+          "SC",
+          "SD",
+          "TN",
+          "TX",
+          "UT",
+          "VA",
+          "VT",
+          "WA",
+          "WI",
+          "WV",
+          "WY"
+        ],
+        "status": "filled",
+        "source_url": "https://directmeds.com/how-directmeds-works",
+        "checked_at": "2026-12-09",
+        "quote": "DirectMeds serves all U.S. states except Mississippi and Louisiana, where prescription of weight loss medications via telehealth is prohibited by state law.",
+        "read_method": "firecrawl",
+        "note": "48 states: all 50 except MS and LA. DC and territories not mentioned."
+      },
+      "fda_letters": {
+        "value": [
+          {
+            "date": "2025-09-09",
+            "subject": "Unlawful Sale of Unapproved and Misbranded Drugs to United States Consumers Over the Internet (Telehealth)",
+            "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/directmedscom-inc-dba-directmeds-716822-09092025",
+            "addressed_to": "directmeds.com, Inc. dba DirectMeds",
+            "kind": "warning"
+          }
+        ],
+        "status": "filled",
+        "source_url": "https://www.fda.gov/datatables/views/ajax?search_api_fulltext=directmeds.com&length=100&start=0&view_display_id=warning_letter_solr_block&view_name=warning_letter_solr_index&draw=1",
+        "checked_at": "2026-12-09",
+        "quote": "directmeds.com, Inc. dba DirectMeds | 09/09/2025 | Unlawful Sale of Unapproved and Misbranded Drugs to United States Consumers Over the Internet (Telehealth) (FDA index API, 1 record)",
+        "read_method": "api",
+        "note": "Queries: directmeds, DirectMeds, directmeds.com (1 record each, the same letter); \"Direct Meds\" (28 records, none for this company). The letter cites sections 502(a) and 502(bb) for website claims that compounded semaglutide and tirzepatide use \"the same active ingredient\" as the brand-name drugs. The index lists no response or close-out letter."
+      },
+      "providers": [
+        {
+          "id": "direct-meds",
+          "name": "Direct Meds",
+          "kind": "telehealth",
+          "review_url": "https://priceandsource.com/glp-1/direct-meds-review/"
+        }
+      ]
+    },
+    {
+      "id": "eden",
+      "name": "Eden",
+      "legal_entity": {
+        "value": "Eden Health International Inc.",
+        "status": "filled",
+        "source_url": "https://www.eden.health/policies/terms-of-service",
+        "checked_at": "2026-12-09",
+        "quote": "Eden Health International Inc. and its affiliates (collectively, \"Eden,\" \"we\", \"us\", or \"our\") own and operate the website located at www.eden.health",
+        "read_method": "firecrawl",
+        "note": "Terms dated \"Date of last revision: November 16, 2026\". Notice address is a registered agent in Wilmington, DE (\"Eden Health International Inc., Firstbase Agent LLC, 1007 N Orange St., 4th Fl, Ste 2985, Wilmington, DE 19801\"); the contact page gives 110 16th St, Ste 1431, Denver, CO 80202."
+      },
+      "parent_or_owner": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://www.eden.health/policies/terms-of-service",
+        "checked_at": "2026-12-09",
+        "quote": null,
+        "read_method": "firecrawl"
+      },
+      "pharmacies": {
+        "value": [
+          {
+            "name": "Eden Pharmacy (formerly Contigo Compounding)",
+            "type": "503A",
+            "location": "Albuquerque, NM"
+          }
+        ],
+        "status": "filled",
+        "source_url": "https://www.eden.health/glp-1/semaglutide",
+        "checked_at": "2026-12-09",
+        "quote": "A pharmacy we actually run. Most telehealth brands send your prescription somewhere else. Eden built the pharmacy into the experience | Albuquerque, New Mexico",
+        "read_method": "firecrawl",
+        "note": "Former name from https://www.edenpharmacy.com/ (\"Contigo is now Eden Pharmacy!\"); 503A from Eden's press release of Aug. 19, 2025 (https://www.prnewswire.com/news-releases/eden-health-expands-personalized-care-platform-through-acquisition-of-contigo-compounding-302533711.html: \"Contigo Compounding, a licensed 503A compounding pharmacy\"). edenpharmacy.com: \"Eden Pharmacy directly serves 38 states and Washington, D.C.\"; unnamed \"trusted network partners\" serve AK, AR, CA, IL, KY, LA, MS, NE, NC, SC, TN, VA. The terms also let the member choose another pharmacy."
+      },
+      "states": {
+        "value": [
+          "AL",
+          "AK",
+          "AZ",
+          "AR",
+          "CA",
+          "CO",
+          "CT",
+          "DE",
+          "FL",
+          "GA",
+          "HI",
+          "ID",
+          "IL",
+          "IN",
+          "IA",
+          "KS",
+          "KY",
+          "LA",
+          "ME",
+          "MD",
+          "MA",
+          "MI",
+          "MN",
+          "MS",
+          "MO",
+          "MT",
+          "NE",
+          "NV",
+          "NH",
+          "NJ",
+          "NM",
+          "NY",
+          "NC",
+          "ND",
+          "OH",
+          "OK",
+          "OR",
+          "PA",
+          "RI",
+          "SC",
+          "SD",
+          "TN",
+          "TX",
+          "UT",
+          "VT",
+          "VA",
+          "WA",
+          "WV",
+          "WI",
+          "WY"
+        ],
+        "status": "filled",
+        "source_url": "https://www.tryeden.com/",
+        "checked_at": "2026-12-09",
+        "quote": "We are currently able to serve GLP-1 programs to all 50 states.",
+        "read_method": "firecrawl",
+        "note": "\"all 50 states\" (DC not mentioned); the same answer is on every GLP-1 product page."
+      },
+      "fda_letters": {
+        "value": [
+          {
+            "date": "2026-06-08",
+            "subject": "False & Misleading Claims/Misbranded (Telehealth)",
+            "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/eden-health-international-inc-dba-eden-728279-06082026",
+            "addressed_to": "Eden Health International Inc. dba Eden",
+            "kind": "warning"
+          }
+        ],
+        "status": "filled",
+        "source_url": "https://www.fda.gov/datatables/views/ajax?search_api_fulltext=Eden%20Health%20International&length=100&start=0&view_display_id=warning_letter_solr_block&view_name=warning_letter_solr_index&draw=1",
+        "checked_at": "2026-12-09",
+        "quote": "Eden Health International Inc. dba Eden | False & Misleading Claims/Misbranded (Telehealth)",
+        "read_method": "api",
+        "note": "Letter MARCS-CMS 728279, posted 06/16/2026, no close-out shown. About the website https://www.tryeden.com reviewed in March 2026: vial labels showing \"Eden\" suggested Eden was the compounder \"when in fact it is not\", and the site called its sources \"FDA-licensed 503(a) outsourcing facilities\". Other queries: \"Eden Health\" 4 rows (this letter plus 3 unrelated: Eden F&C Co., Ltd; Rex Implants Inc.; Eden's Answers, Inc.), \"Eden Pharmacy\" 1 row (this letter), \"Contigo\", \"Contigo Compounding\", \"tryeden\", \"eden.health\" 0 rows."
+      },
+      "providers": [
+        {
+          "id": "eden",
+          "name": "Eden",
+          "kind": "telehealth",
+          "review_url": "https://priceandsource.com/glp-1/eden-review/"
+        }
+      ]
+    },
+    {
+      "id": "embody",
+      "name": "Embody",
+      "legal_entity": {
+        "value": "Modern Metabolic Medicine, Inc., d/b/a Embody",
+        "status": "filled",
+        "source_url": "https://joinem.co/pages/terms-conditions",
+        "checked_at": "2026-12-06",
+        "quote": "Modern Metabolic Medicine, Inc., d/b/a Embody, a Delaware corporation",
+        "read_method": "http"
+      },
+      "parent_or_owner": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://joinem.co/pages/terms-conditions",
+        "checked_at": "2026-12-06",
+        "quote": null,
+        "read_method": "http"
+      },
+      "pharmacies": {
+        "value": [
+          {
+            "name": "Red Rock Compounding Pharmacy",
+            "type": "503A",
+            "location": "240 East 100 South, Suite 220, St. George, UT 84790"
+          },
+          {
+            "name": "Health Warehouse",
+            "type": "mail_order",
+            "location": "7107 Industrial Rd., Florence, KY 41042"
+          },
+          {
+            "name": "Precision Medicine",
+            "location": "2657 Merrick Road, Bellmore, NY 11710"
+          },
+          {
+            "name": "Triad Rx",
+            "location": "26258 Pollard Road, Daphne, AL 36526"
+          }
+        ],
+        "status": "filled",
+        "source_url": "https://joinem.co/",
+        "checked_at": "2026-12-09",
+        "quote": "Partner pharmacies include: Red Rock Compounding Pharmacy ... Health Warehouse ... Precision Medicine ... Triad Rx",
+        "read_method": "http",
+        "note": "Re-read 2026-12-09 with firecrawl rawHtml: the list is in the page HTML but not in the rendered markdown (likely a collapsed block); plain curl now gets a 'Verifying your connection' page. Address discrepancy: Embody writes '240 East 100 South' for Red Rock, NPI and FDA records show 1240 E 100 S Unit 220. Types are ours from FDA/NPI records (pharmacy_facts), Embody itself says only 'state-licensed 503A compounding pharmacies'."
+      },
+      "states": {
+        "value": null,
+        "status": "not_readable_without_intake",
+        "source_url": "https://joinem.co/",
+        "checked_at": "2026-12-06",
+        "quote": null,
+        "read_method": "http"
+      },
+      "fda_letters": {
+        "value": [],
+        "status": "filled",
+        "source_url": "https://www.fda.gov/datatables/views/ajax?search_api_fulltext=Modern%20Metabolic%20Medicine&length=100&start=0&view_display_id=warning_letter_solr_block&view_name=warning_letter_solr_index&draw=1",
+        "checked_at": "2026-12-09",
+        "quote": null,
+        "read_method": "api",
+        "note": "None found for \"Embody\" or \"Modern Metabolic Medicine\" (0 rows each)."
+      },
+      "providers": [
+        {
+          "id": "embody",
+          "name": "Embody",
+          "kind": "telehealth",
+          "review_url": "https://priceandsource.com/glp-1/embody-review/"
+        }
+      ]
+    },
+    {
+      "id": "found",
+      "name": "Found",
+      "legal_entity": {
+        "value": "Found Health, Inc.",
+        "status": "filled",
+        "source_url": "https://joinfound.com/terms/terms-and-conditions",
+        "checked_at": "2026-12-06",
+        "quote": "govern your use of the Found Health, Inc. website",
+        "read_method": "http"
+      },
+      "parent_or_owner": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://joinfound.com/terms/terms-and-conditions",
+        "checked_at": "2026-12-06",
+        "quote": null,
+        "read_method": "http"
+      },
+      "pharmacies": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://joinfound.com/our-care/how-we-source",
+        "checked_at": "2026-12-09",
+        "quote": "We don’t name our pharmacies on the site, but you’ll find the pharmacy’s name on your prescription label.",
+        "read_method": "firecrawl",
+        "note": "New, clearer quote. Same page: 'Found works with both 503A compounding pharmacies and 503B outsourcing facilities.' and 'Our partner pharmacy is licensed in every state where it dispenses, and it's LegitScript certified'; product page /medication/compounded-tirzepatide says 'A licensed 503A pharmacy makes it'. Also read: terms-and-conditions, privacy-policy, hipaa-authorization, home (rendered HTML)."
+      },
+      "states": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://joinfound.com/weight-loss",
+        "checked_at": "2026-12-06",
+        "quote": "Not available in all states.",
+        "read_method": "http"
+      },
+      "fda_letters": {
+        "value": [],
+        "status": "filled",
+        "source_url": "https://www.fda.gov/datatables/views/ajax?search_api_fulltext=%22Found%20Health%22&length=100&start=0&view_display_id=warning_letter_solr_block&view_name=warning_letter_solr_index&draw=1",
+        "checked_at": "2026-12-09",
+        "quote": "FDA warning-letter index API returned 0 matching letters for: \"Found Health, Inc.\"; joinfound; Found Health; research file data/fda_match_to_providers.json (pulled 2026-11-23) lists 0 matches; research/05-rules/fda-warning-letters.csv (166 rows) has no row for this company",
+        "read_method": "api",
+        "note": "None found: \"Found Health\" (quoted) returns no letter."
+      },
+      "providers": [
+        {
+          "id": "found",
+          "name": "Found",
+          "kind": "telehealth",
+          "review_url": "https://priceandsource.com/glp-1/found-review/"
+        }
+      ]
+    },
+    {
+      "id": "goodlife",
+      "name": "GoodLife Health",
+      "legal_entity": {
+        "value": "GoodLife Health Professional Corporation (Arizona professional corporation, clinical entity); GoodLife Health Management Inc (Arizona corporation, technology, membership billing and administration)",
+        "status": "filled",
+        "source_url": "https://goodlifehealth.ai/legal/terms",
+        "checked_at": "2026-12-06",
+        "quote": "GoodLife Health Professional Corporation, the clinician-owned Arizona professional corporation responsible for all clinical care, and GoodLife Health Management Inc, the Arizona corporation that provides the technology platform, membership billing, and administration",
+        "read_method": "http"
+      },
+      "parent_or_owner": {
+        "value": "Professional corporation 100% owned by Kristin Makinajyan, DNP (FNP); management company owned 50/50 by Dev Chatterjee and Dikran Gligoriu",
+        "status": "filled",
+        "source_url": "https://goodlifehealth.ai/legal/corporate-structure",
+        "checked_at": "2026-12-06",
+        "quote": "Owned 50% / 50% by Dev Chatterjee and Dikran Gligoriu",
+        "read_method": "http"
+      },
+      "pharmacies": {
+        "value": [
+          {
+            "name": "LillyDirect",
+            "type": "manufacturer",
+            "location": "US"
+          },
+          {
+            "name": "NovoCare Direct",
+            "type": "manufacturer",
+            "location": "US"
+          }
+        ],
+        "status": "filled",
+        "source_url": "https://goodlifehealth.ai/medical-weight-loss",
+        "checked_at": "2026-12-06",
+        "quote": "our partner pharmacy network, LillyDirect for Zepbound, NovoCare Direct for Wegovy, or your own insurance benefit if you choose to use it",
+        "read_method": "http"
+      },
+      "states": {
+        "value": [
+          "AL",
+          "AK",
+          "AZ",
+          "AR",
+          "CA",
+          "CO",
+          "CT",
+          "DE",
+          "FL",
+          "GA",
+          "HI",
+          "ID",
+          "IL",
+          "IN",
+          "IA",
+          "KS",
+          "KY",
+          "LA",
+          "ME",
+          "MD",
+          "MA",
+          "MI",
+          "MN",
+          "MS",
+          "MO",
+          "MT",
+          "NE",
+          "NV",
+          "NH",
+          "NJ",
+          "NM",
+          "NY",
+          "NC",
+          "ND",
+          "OH",
+          "OK",
+          "OR",
+          "PA",
+          "RI",
+          "SC",
+          "SD",
+          "TN",
+          "TX",
+          "UT",
+          "VT",
+          "VA",
+          "WA",
+          "WV",
+          "WI",
+          "WY"
+        ],
+        "status": "filled",
+        "source_url": "https://goodlifehealth.ai/pricing",
+        "checked_at": "2026-12-06",
+        "quote": "GoodLife Health serves all 50 U.S. states. The eligibility check confirms availability where you live.",
+        "read_method": "http",
+        "note": "all 50 U.S. states (DC not mentioned); eligibility check confirms availability"
+      },
+      "fda_letters": {
+        "value": [],
+        "status": "filled",
+        "source_url": "https://www.fda.gov/datatables/views/ajax?search_api_fulltext=GoodLife%20Health&length=100&start=0&view_display_id=warning_letter_solr_block&view_name=warning_letter_solr_index&draw=1",
+        "checked_at": "2026-12-09",
+        "quote": "\"recordsFiltered\": 0 (FDA warning-letter index, queries listed in note)",
+        "read_method": "api",
+        "note": "None found."
+      },
+      "providers": [
+        {
+          "id": "goodlife",
+          "name": "GoodLife Health",
+          "kind": "telehealth",
+          "review_url": "https://priceandsource.com/glp-1/goodlife-review/"
+        }
+      ]
+    },
+    {
+      "id": "healthrx",
+      "name": "HealthRX",
+      "legal_entity": {
+        "value": "HealthRX.com LLC",
+        "status": "filled",
+        "source_url": "https://healthrx.com/pricing",
+        "checked_at": "2026-12-06",
+        "quote": "© 2026 HealthRX.com LLC",
+        "read_method": "http"
+      },
+      "parent_or_owner": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://healthrx.com/about",
+        "checked_at": "2026-12-06",
+        "quote": "Medical leadership Terry Dubrow, MD Founder",
+        "read_method": "http"
+      },
+      "pharmacies": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://healthrx.com/faq",
+        "checked_at": "2026-12-09",
+        "quote": "Which pharmacy fills my prescription? A licensed pharmacy.",
+        "read_method": "http",
+        "note": "Unchanged. Re-read 2026-12-09: FAQ, how-it-works, terms (last updated Nov 7, 2026), privacy, telehealth consent ('prepared by licensed 503A compounding pharmacies'; 'HealthRX.com has a financial relationship with the healthcare providers and pharmacy partners'), /research/compounded-glp1-price-index, home."
+      },
+      "states": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://healthrx.com/pricing",
+        "checked_at": "2026-12-06",
+        "quote": "Service is available in most US states for adults 18 and older.",
+        "read_method": "http",
+        "note": "Most US states, not all; the list of states not covered is not published (support confirms by email before ordering; full refund if the state cannot be served)"
+      },
+      "fda_letters": {
+        "value": [],
+        "status": "filled",
+        "source_url": "https://www.fda.gov/datatables/views/ajax?search_api_fulltext=HealthRX&length=100&start=0&view_display_id=warning_letter_solr_block&view_name=warning_letter_solr_index&draw=1",
+        "checked_at": "2026-12-09",
+        "quote": null,
+        "read_method": "api",
+        "note": "None found for \"HealthRX\" (0 rows in the FDA warning-letter index)."
+      },
+      "providers": [
+        {
+          "id": "healthrx",
+          "name": "HealthRX",
+          "kind": "telehealth",
+          "review_url": "https://priceandsource.com/glp-1/healthrx-review/"
+        }
+      ]
+    },
+    {
+      "id": "hims-hers",
+      "name": "Hims & Hers Health",
+      "legal_entity": {
+        "value": "Hims & Hers Health, Inc. (operates the brands as \"dba Hims\" and \"dba Hers\"; pages and the app name the seller \"Hims, Inc.\")",
+        "status": "filled",
+        "source_url": "https://data.sec.gov/submissions/CIK0001773751.json",
+        "checked_at": "2026-12-06",
+        "quote": "\"name\":\"Hims & Hers Health, Inc.\"",
+        "read_method": "api"
+      },
+      "parent_or_owner": {
+        "value": "Public company, NYSE: HIMS (itself the parent of both brands)",
+        "status": "filled",
+        "source_url": "https://data.sec.gov/submissions/CIK0001773751.json",
+        "checked_at": "2026-12-06",
+        "quote": "\"tickers\":[\"HIMS\"],\"exchanges\":[\"NYSE\"]",
+        "read_method": "api"
+      },
+      "pharmacies": {
+        "value": null,
+        "status": "blocked_automation",
+        "source_url": "https://www.hims.com/weight-loss",
+        "checked_at": "2026-12-06",
+        "quote": null,
+        "read_method": "rendered"
+      },
+      "states": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://www.hims.com/weight-loss/faq",
+        "checked_at": "2026-12-09",
+        "quote": "GLP-1s are not yet available in all 50 states. However, Hims is working to expand our offering as soon as possible.",
+        "read_method": "firecrawl"
+      },
+      "fda_letters": {
+        "value": [
+          {
+            "date": "2025-09-09",
+            "subject": "Unlawful Sale of Unapproved and Misbranded Drugs to United States Consumers Over the Internet (Telehealth)",
+            "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/hims-hers-health-inc-dba-hims-716567-09092025",
+            "addressed_to": "Hims & Hers Health, Inc. dba Hims",
+            "kind": "warning"
+          },
+          {
+            "date": "2025-09-09",
+            "subject": "Unlawful Sale of Unapproved and Misbranded Drugs to United States Consumers Over the Internet (Telehealth)",
+            "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/hims-hers-health-inc-dba-hers-716825-09092025",
+            "addressed_to": "Hims & Hers Health, Inc. dba Hers",
+            "kind": "warning"
+          }
+        ],
+        "status": "filled",
+        "source_url": "https://www.fda.gov/datatables/views/ajax?search_api_fulltext=Hims%20%26%20Hers%20Health&length=100&start=0&view_display_id=warning_letter_solr_block&view_name=warning_letter_solr_index&draw=1",
+        "checked_at": "2026-12-09",
+        "quote": "Hims & Hers Health, Inc. dba Hims | 09/09/2025 | Unlawful Sale of Unapproved and Misbranded Drugs to United States Consumers Over the Internet (Telehealth) ... Hims & Hers Health, Inc. dba Hers | 09/09/2025 | same subject (FDA index API, 2 records)",
+        "read_method": "api"
+      },
+      "providers": [
+        {
+          "id": "hers",
+          "name": "Hers",
+          "kind": "telehealth",
+          "review_url": "https://priceandsource.com/glp-1/hers-review/"
+        },
+        {
+          "id": "hims",
+          "name": "Hims",
+          "kind": "telehealth",
+          "review_url": "https://priceandsource.com/glp-1/hims-review/"
+        }
+      ]
+    },
+    {
+      "id": "eli-lilly",
+      "name": "Eli Lilly and Company",
+      "legal_entity": {
+        "value": "Lilly USA, LLC / Eli Lilly and Company",
+        "status": "filled",
+        "source_url": "https://pricinginfo.lilly.com/zepbound",
+        "checked_at": "2026-12-06",
+        "quote": "Lilly USA LLC's direct to patient price is the price at which Lilly sells the product directly to patients.",
+        "read_method": "rendered"
+      },
+      "parent_or_owner": {
+        "value": "Eli Lilly and Company",
+        "status": "filled",
+        "source_url": "https://trumprx.gov/p/zepbound",
+        "checked_at": "2026-12-06",
+        "quote": "Eli Lilly and Company manages all Zepbound (Tirzepatide) Vial orders through LillyDirect®.",
+        "read_method": "http"
+      },
+      "pharmacies": {
+        "value": [
+          {
+            "name": "LillyDirect Pharmacy",
+            "type": "mail_order"
+          },
+          {
+            "name": "Retail pickup option",
+            "type": "retail"
+          }
+        ],
+        "status": "filled",
+        "source_url": "https://www.lilly.com/lillydirect/zepbound",
+        "checked_at": "2026-12-06",
+        "quote": "Free delivery | Pickup available",
+        "read_method": "http"
+      },
+      "states": {
+        "value": "all_50_plus_dc",
+        "status": "filled",
+        "source_url": "https://zepbound.lilly.com/coverage-savings",
+        "checked_at": "2026-12-06",
+        "quote": "You are a resident of the United States or Puerto Rico",
+        "read_method": "http",
+        "note": "United States and Puerto Rico (self-pay offer terms)"
+      },
+      "fda_letters": {
+        "value": [
+          {
+            "date": "2025-09-09",
+            "subject": "False & Misleading Claims/Misbranded",
+            "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/eli-lilly-and-company-716462-09092025",
+            "addressed_to": "Eli Lilly and Company",
+            "kind": "warning"
+          },
+          {
+            "date": "2025-09-09",
+            "subject": "False & Misleading Claims/Misbranded",
+            "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/eli-lilly-and-company-716475-09092025",
+            "addressed_to": "Eli Lilly and Company",
+            "kind": "warning"
+          },
+          {
+            "date": "2025-09-09",
+            "subject": "False & Misleading Claims/Misbranded",
+            "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/eli-lilly-and-company-716485-09092025",
+            "addressed_to": "Eli Lilly and Company",
+            "kind": "warning"
+          }
+        ],
+        "status": "filled",
+        "source_url": "https://www.fda.gov/datatables/views/ajax?search_api_fulltext=Eli%20Lilly&length=100&start=0&view_display_id=warning_letter_solr_block&view_name=warning_letter_solr_index&draw=1",
+        "checked_at": "2026-12-09",
+        "quote": "Eli Lilly and Company | 09/09/2025 | False & Misleading Claims/Misbranded (3 records, FDA index API)",
+        "read_method": "api",
+        "note": "Fact-check 2026-12-06: was not_applicable. The FDA index lists three letters of 2025-09-09 to Eli Lilly and Company about Zepbound promotion (local TV segments and a TV special). They are manufacturer advertising letters, not telehealth sales letters."
+      },
+      "providers": [
+        {
+          "id": "lillydirect",
+          "name": "LillyDirect",
+          "kind": "manufacturer",
+          "review_url": "https://priceandsource.com/glp-1/lillydirect-review/"
+        }
+      ]
+    },
+    {
+      "id": "mochi",
+      "name": "Mochi Health",
+      "legal_entity": {
+        "value": "Mochi Health Corp.",
+        "status": "filled",
+        "source_url": "https://joinmochi.com/policies/termsandconditions",
+        "checked_at": "2026-12-06",
+        "quote": "services provided by Mochi Health Corp.,",
+        "read_method": "http"
+      },
+      "parent_or_owner": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://joinmochi.com/policies/termsandconditions",
+        "checked_at": "2026-12-06",
+        "quote": null,
+        "read_method": "http"
+      },
+      "pharmacies": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://joinmochi.com/policies/faqs",
+        "checked_at": "2026-12-06",
+        "quote": "Compounded semaglutide and tirzepatide are made by licensed partner pharmacies",
+        "read_method": "http",
+        "note": "Not named by the provider."
+      },
+      "states": {
+        "value": "all_50_plus_dc",
+        "status": "filled",
+        "source_url": "https://joinmochi.com/policies/faqs",
+        "checked_at": "2026-12-06",
+        "quote": "compounded medication ships to all 50 states and Washington, DC. Some doses, promotions, dietitian availability and Covered with Mochi vary by state.",
+        "read_method": "http"
+      },
+      "fda_letters": {
+        "value": [],
+        "status": "filled",
+        "source_url": "https://www.fda.gov/datatables/views/ajax?search_api_fulltext=Mochi%20Health&length=100&start=0&view_display_id=warning_letter_solr_block&view_name=warning_letter_solr_index&draw=1",
+        "checked_at": "2026-12-09",
+        "quote": "FDA warning-letter index API returned 0 matching letters for: Mochi Health; Mochi Health Corp; research file data/fda_match_to_providers.json (pulled 2026-11-23) lists 0 matches; research/05-rules/fda-warning-letters.csv (166 rows) has no row for this company",
+        "read_method": "api",
+        "note": "None found: \"Mochi Health\" returns 1 unrelated letter (Mochivap, tobacco, 2023)."
+      },
+      "providers": [
+        {
+          "id": "mochi",
+          "name": "Mochi Health",
+          "kind": "telehealth",
+          "review_url": "https://priceandsource.com/glp-1/mochi-review/"
+        }
+      ]
+    },
+    {
+      "id": "novo-nordisk",
+      "name": "Novo Nordisk",
+      "legal_entity": {
+        "value": "Novo Nordisk programme operated through licensed pharmacies: Lifefill I, LLC d/b/a NovoCare, and CoAssist Pharmacy d/b/a NovoCare Legacy",
+        "status": "filled",
+        "source_url": "https://www.novocaredeliveryterms.com",
+        "checked_at": "2026-12-06",
+        "quote": "Novocare (Lifefill I, LLC d/b/a Novocare ) Novocare Legacy (CoAssist Pharmacy d/b/a Novocare Legacy)",
+        "read_method": "http"
+      },
+      "parent_or_owner": {
+        "value": "Novo Nordisk (the programme terms are set by Novo Nordisk)",
+        "status": "filled",
+        "source_url": "https://www.novocare.com/patient/medicines/wegovy.html",
+        "checked_at": "2026-12-06",
+        "quote": "Novo Nordisk reserves the right to modify or cancel this program at any time.",
+        "read_method": "http"
+      },
+      "pharmacies": {
+        "value": [
+          {
+            "name": "CenterWell Pharmacy",
+            "type": "mail_order",
+            "location": "US"
+          },
+          {
+            "name": "CoAssist Pharmacy d/b/a NovoCare Legacy",
+            "type": "mail_order",
+            "location": "US"
+          },
+          {
+            "name": "BlinkRx Network Pharmacies (Lifefill I, LLC d/b/a NovoCare)",
+            "type": "mail_order",
+            "location": "US"
+          }
+        ],
+        "status": "filled",
+        "source_url": "https://www.novocaredeliveryterms.com",
+        "checked_at": "2026-12-06",
+        "quote": "These cash/self-pay prescriptions are filled by Centerwell Pharmacy, CoAssist Pharmacy d/b/a Novocare Legacy or BlinkRx Network Pharmacies.",
+        "read_method": "http"
+      },
+      "states": {
+        "value": "all_50_plus_dc",
+        "status": "filled",
+        "source_url": "https://www.novocaredeliveryterms.com",
+        "checked_at": "2026-12-06",
+        "quote": "licensed to dispense into all 50 states, the District of Columbia, and Puerto Rico",
+        "read_method": "http"
+      },
+      "fda_letters": {
+        "value": [
+          {
+            "date": "2025-09-09",
+            "subject": "False & Misleading Claims/Misbranded",
+            "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/novo-nordisk-inc-716495-09092025",
+            "addressed_to": "Novo Nordisk Inc.",
+            "kind": "warning"
+          },
+          {
+            "date": "2026-02-05",
+            "subject": "Wegovy tablets TV ad, misleading comparison",
+            "url": "https://www.fda.gov/media/191020/download?attachment",
+            "addressed_to": "Novo Nordisk Inc.",
+            "kind": "untitled"
+          },
+          {
+            "date": "2026-02-26",
+            "subject": "Ozempic consumer video, misleading efficacy comparison",
+            "url": "https://www.fda.gov/media/191387/download?attachment",
+            "addressed_to": "Novo Nordisk Inc.",
+            "kind": "untitled"
+          },
+          {
+            "date": "2026-03-05",
+            "subject": "Postmarketing Adverse Drug Experience Reporting Requirements",
+            "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/novo-nordisk-inc-717576-03052026",
+            "addressed_to": "Novo Nordisk Inc.",
+            "kind": "warning"
+          }
+        ],
+        "status": "filled",
+        "source_url": "https://www.fda.gov/datatables/views/ajax?search_api_fulltext=Novo%20Nordisk&length=100&start=0&view_display_id=warning_letter_solr_block&view_name=warning_letter_solr_index&draw=1",
+        "checked_at": "2026-12-09",
+        "quote": "Novo Nordisk Inc. | 09/09/2025 | False & Misleading Claims/Misbranded ... Novo Nordisk Inc. | 03/05/2026 | Postmarketing Adverse Drug Experience Reporting Requirements (FDA index API); the two February 2026 letters are in research/05-rules/fda-warning-letters.csv",
+        "read_method": "api",
+        "note": "Fact-check 2026-12-06: the earlier record said 0 letters; the FDA index returns the 2025-09-09 and 2026-03-05 letters for \"Novo Nordisk\". These are manufacturer advertising and reporting letters, not telehealth sales letters."
+      },
+      "providers": [
+        {
+          "id": "novocare",
+          "name": "NovoCare",
+          "kind": "manufacturer",
+          "review_url": "https://priceandsource.com/glp-1/novocare-review/"
+        }
+      ]
+    },
+    {
+      "id": "remedy-meds",
+      "name": "Remedy Meds",
+      "legal_entity": {
+        "value": "Remedy Meds LLC",
+        "status": "filled",
+        "source_url": "https://remedymeds.com/legal/terms-of-service",
+        "checked_at": "2026-12-09",
+        "quote": "These Terms of Service (\"Terms\") are an agreement between you and Remedy Meds LLC, a Delaware limited liability company",
+        "read_method": "firecrawl",
+        "note": "Delaware LLC. The FDA letter and BBB give the address 480 Morris Ave, Summit, NJ 07901. Clinical care is by Professional Entities named in the terms: OpenLoop Healthcare Partners, PC, JMP Medical, P.A., KMG Medical Group MO, P.C."
+      },
+      "parent_or_owner": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://remedymeds.com/legal/terms-of-service",
+        "checked_at": "2026-12-09",
+        "quote": "on behalf of itself and its parent(s) and affiliate(s)",
+        "read_method": "firecrawl",
+        "note": "The terms mention a parent but do not name it."
+      },
+      "pharmacies": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://remedymeds.com/",
+        "checked_at": "2026-12-09",
+        "quote": "Direct from licensed U.S. compounding pharmacies",
+        "read_method": "rendered",
+        "note": "Not named by the provider. The tirzepatide page says \"Licensed 503A pharmacy\" (https://remedymeds.com/medication/comp-tirz-inj); the telehealth consent says \"Prescriptions will be fulfilled by the Professional Entities' pharmacy partners\"."
+      },
+      "states": {
+        "value": [
+          "AL",
+          "AK",
+          "AZ",
+          "AR",
+          "CA",
+          "CO",
+          "CT",
+          "DE",
+          "FL",
+          "GA",
+          "HI",
+          "ID",
+          "IL",
+          "IN",
+          "IA",
+          "KS",
+          "KY",
+          "ME",
+          "MD",
+          "MA",
+          "MI",
+          "MN",
+          "MS",
+          "MO",
+          "MT",
+          "NE",
+          "NV",
+          "NH",
+          "NJ",
+          "NM",
+          "NY",
+          "NC",
+          "ND",
+          "OH",
+          "OK",
+          "OR",
+          "PA",
+          "RI",
+          "SC",
+          "SD",
+          "TN",
+          "TX",
+          "UT",
+          "VT",
+          "VA",
+          "WA",
+          "WV",
+          "WI",
+          "WY"
+        ],
+        "status": "conflict",
+        "source_url": "https://remedymeds.com/",
+        "checked_at": "2026-12-09",
+        "quote": "Remedy is available in 49 U.S. states. At this time, we’re unable to provide services in Louisiana or outside the United States.",
+        "read_method": "rendered",
+        "note": "FAQ vs terms: \"Remedy is available in 49 U.S. states\", not Louisiana (home page FAQ, https://remedymeds.com/) vs. \"The Services are available in all fifty (50) states plus the District of Columbia.\" (https://remedymeds.com/legal/terms-of-service, Last Updated October 20, 2026). Value is the FAQ list; DC not mentioned in the FAQ."
+      },
+      "fda_letters": {
+        "value": [
+          {
+            "date": "2025-09-09",
+            "subject": "Unlawful Sale of Unapproved and Misbranded Drugs to United States Consumers Over the Internet (Telehealth)",
+            "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/remedy-meds-716830-09092025",
+            "addressed_to": "Remedy Meds",
+            "kind": "warning"
+          }
+        ],
+        "status": "filled",
+        "source_url": "https://www.fda.gov/datatables/views/ajax?search_api_fulltext=Remedy%20Meds&length=100&start=0&view_display_id=warning_letter_solr_block&view_name=warning_letter_solr_index&draw=1",
+        "checked_at": "2026-12-09",
+        "quote": "Remedy Meds | 09/09/2025 | Unlawful Sale of Unapproved and Misbranded Drugs to United States Consumers Over the Internet (Telehealth) (FDA index API, 4 records, 1 for this company)",
+        "read_method": "api",
+        "note": "Queries: Remedy Meds, remedymeds, remedymeds.com, Remedy Realm, Concierge Services. Letter posted 2025-09-16, MARCS-CMS 716830, to 480 Morris Ave, Summit, NJ, about remedymeds.com: claims \"Same active ingredient as Ozempic and Wegovy\" and \"Same active ingredient as Mounjaro and Zepbound\" for compounded semaglutide and tirzepatide called false or misleading. Not this company: \"Concierge Services PC dba The Remedy Realm\" (letter 2026-11-24, posted 2026-12-08) is about https://www.theremedyrealm.com, a different website and recipient (Avraham Schreiber, MD)."
+      },
+      "providers": [
+        {
+          "id": "remedy-meds",
+          "name": "Remedy Meds",
+          "kind": "telehealth",
+          "review_url": "https://priceandsource.com/glp-1/remedy-meds-review/"
+        }
+      ]
+    },
+    {
+      "id": "ro",
+      "name": "Ro",
+      "legal_entity": {
+        "value": "Roman Health Ventures Inc. (affiliates: Roman Health Medical LLC, Roman Health Pharmacy LLC, Dadi, LLC, Modern Health Inc.)",
+        "status": "filled",
+        "source_url": "https://ro.co/terms-of-use/",
+        "checked_at": "2026-12-06",
+        "quote": "Roman Health Ventures Inc. and its affiliates including Roman Health Medical LLC, Roman Health Pharmacy LLC, Dadi, LLC, and Modern Health Inc.",
+        "read_method": "firecrawl"
+      },
+      "parent_or_owner": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://ro.co/terms-of-use/",
+        "checked_at": "2026-12-06",
+        "quote": null,
+        "read_method": "firecrawl"
+      },
+      "pharmacies": {
+        "value": [
+          {
+            "name": "Roman Health Pharmacy LLC (Ro Pharmacy Network)",
+            "type": "mail_order"
+          },
+          {
+            "name": "LillyDirect partner pharmacy",
+            "type": "mail_order"
+          }
+        ],
+        "status": "filled",
+        "source_url": "https://ro.co/terms-of-use/",
+        "checked_at": "2026-12-06",
+        "quote": "your prescription may be dispensed by a pharmacy within the Ro Pharmacy Network or a LillyDirect partner pharmacy",
+        "read_method": "firecrawl"
+      },
+      "states": {
+        "value": null,
+        "status": "not_readable_without_intake",
+        "source_url": "https://ro.co/terms-of-use/",
+        "checked_at": "2026-12-06",
+        "quote": "Certain of our Services are currently only available to individuals located in certain states. You will be provided with notice of such limitations ... when using those parts of the Services.",
+        "read_method": "firecrawl"
+      },
+      "fda_letters": {
+        "value": [],
+        "status": "filled",
+        "source_url": "https://www.fda.gov/datatables/views/ajax?search_api_fulltext=Roman%20Health&length=100&start=0&view_display_id=warning_letter_solr_block&view_name=warning_letter_solr_index&draw=1",
+        "checked_at": "2026-12-09",
+        "quote": null,
+        "read_method": "api",
+        "note": "None found: \"Roman Health\" returns 2 unrelated letters (other companies), \"Ro.co\" 0."
+      },
+      "providers": [
+        {
+          "id": "ro",
+          "name": "Ro",
+          "kind": "telehealth",
+          "review_url": "https://priceandsource.com/glp-1/ro-review/"
+        }
+      ]
+    },
+    {
+      "id": "shed",
+      "name": "Shed",
+      "legal_entity": {
+        "value": "Shed Holdings, LLC",
+        "status": "filled",
+        "source_url": "https://www.tryshed.com/resources/legal/terms",
+        "checked_at": "2026-12-06",
+        "quote": "This Site is owned and operated by Shed Holdings, LLC",
+        "read_method": "http"
+      },
+      "parent_or_owner": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://www.tryshed.com/resources/legal/terms",
+        "checked_at": "2026-12-06",
+        "quote": null,
+        "read_method": "http"
+      },
+      "pharmacies": {
+        "value": [
+          {
+            "name": "Strive Compounding Pharmacy",
+            "location": "1275 E Baseline Rd #104, Gilbert, AZ 85233"
+          },
+          {
+            "name": "Promise Pharmacy",
+            "location": "31818 US 19 S, Palm Harbor, FL 34684"
+          },
+          {
+            "name": "DCA Pharmacy",
+            "location": "233 Bedford Way, Franklin, TN 37064"
+          },
+          {
+            "name": "Everwell Pharmacy",
+            "location": "6506 N Davis Hwy, Pensacola, FL 32504"
+          },
+          {
+            "name": "Custom Ivy Pharmacy",
+            "location": "72 Argonaut, Suite 130, Aliso Viejo, CA 92656"
+          },
+          {
+            "name": "Boothwyn Pharmacy",
+            "location": "221 Gale Lane, Kennett Square, PA 19348"
+          },
+          {
+            "name": "LillyDirect",
+            "type": "manufacturer",
+            "location": "US"
+          },
+          {
+            "name": "NovoCare",
+            "type": "manufacturer",
+            "location": "US"
+          }
+        ],
+        "status": "filled",
+        "source_url": "https://www.tryshed.com/resources/legal/terms",
+        "checked_at": "2026-12-09",
+        "quote": "38. Pharmacy Partners Strive Compounding Pharmacy: 1275 E Baseline Rd #104 Gilbert, AZ 85233 Promise Pharmacy:",
+        "read_method": "http",
+        "note": "Re-read 2026-12-09, list unchanged (DCA Pharmacy listed twice). Shed does not say which partner fills compounded GLP-1. Types are ours from FDA/NPI/pharmacy sites (pharmacy_facts). Address discrepancy: Shed writes 'US 19 S' for Promise, FDA and NPI write 'US Highway 19 N'. Legal names: Strive Pharmacy LLC; Pensacola Apothecary, Inc. dba Everwell Specialty Pharmacy; Custom Ivy Inc."
+      },
+      "states": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://www.tryshed.com/resources/legal/terms",
+        "checked_at": "2026-12-06",
+        "quote": "Providers furnish telehealth services only in states in which they hold an active, unrestricted license to practice.",
+        "read_method": "http"
+      },
+      "fda_letters": {
+        "value": [],
+        "status": "filled",
+        "source_url": "https://www.fda.gov/datatables/views/ajax?search_api_fulltext=Shed%20Holdings&length=100&start=0&view_display_id=warning_letter_solr_block&view_name=warning_letter_solr_index&draw=1",
+        "checked_at": "2026-12-09",
+        "quote": "\"recordsFiltered\": 0 (FDA warning-letter index, queries listed in note)",
+        "read_method": "api",
+        "note": "None found."
+      },
+      "providers": [
+        {
+          "id": "shed",
+          "name": "Shed",
+          "kind": "telehealth",
+          "review_url": "https://priceandsource.com/glp-1/shed-review/"
+        }
+      ]
+    },
+    {
+      "id": "skinnyrx",
+      "name": "SkinnyRx",
+      "legal_entity": {
+        "value": "Lean Rx, Inc.",
+        "status": "filled",
+        "source_url": "https://skinnyrx.com/terms",
+        "checked_at": "2026-12-10",
+        "quote": "Lean Rx, Inc. (“SkinnyRx”, “LeanRx”, “we”, “our” or “us”) owns and operates the SkinnyRx website",
+        "read_method": "firecrawl",
+        "note": "Terms \"Last updated: November 23, 2026\". The FDA letter gives the address 2108 N St Ste N, Sacramento, CA 95816. Medical Director named on the product pages: Sajad Zalzala, M.D. Disputes: AAA arbitration, courts in Sacramento, California."
+      },
+      "parent_or_owner": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://skinnyrx.com/terms",
+        "checked_at": "2026-12-10",
+        "quote": null,
+        "read_method": "firecrawl"
+      },
+      "pharmacies": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://skinnyrx.com/shop/tirzepatide-injectable",
+        "checked_at": "2026-12-10",
+        "quote": "State-licensed 503A Compounding Pharmacy",
+        "read_method": "firecrawl",
+        "note": "No pharmacy is named. The terms: \"Lean Rx, Inc. does not own, operate, control, or have any ownership interest in any pharmacy that dispenses medications to you.\" Branded medications can be \"fulfilled outside SkinnyRx's participating pharmacy lane\" by a third-party pharmacy or a manufacturer-affiliated program (https://skinnyrx.com/terms)."
+      },
+      "states": {
+        "value": [
+          "AK",
+          "AR",
+          "AZ",
+          "CA",
+          "CO",
+          "CT",
+          "DE",
+          "FL",
+          "GA",
+          "HI",
+          "IA",
+          "ID",
+          "IL",
+          "IN",
+          "KS",
+          "KY",
+          "MA",
+          "MD",
+          "ME",
+          "MI",
+          "MN",
+          "MO",
+          "MT",
+          "NC",
+          "ND",
+          "NE",
+          "NH",
+          "NJ",
+          "NM",
+          "NV",
+          "NY",
+          "OH",
+          "OK",
+          "OR",
+          "PA",
+          "RI",
+          "SC",
+          "SD",
+          "TN",
+          "TX",
+          "UT",
+          "VA",
+          "VT",
+          "WA",
+          "WI",
+          "WV",
+          "WY"
+        ],
+        "status": "filled",
+        "source_url": "https://skinnyrx.com/terms",
+        "checked_at": "2026-12-10",
+        "quote": "certain compounded medication and related offerings are currently not available in Alabama, Louisiana, and Mississippi",
+        "read_method": "firecrawl",
+        "note": "Compounded medications: all states but Alabama, Louisiana and Mississippi. \"Branded medication offerings may be available in all U.S. states\". DC is not mentioned, so it is not listed."
+      },
+      "fda_letters": {
+        "value": [
+          {
+            "date": "2026-02-20",
+            "subject": "False & Misleading Claims/Misbranded (Telehealth)",
+            "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/lean-rx-inc-dba-skinnyrx-717989-02202026",
+            "addressed_to": "Lean Rx, Inc. dba SkinnyRx",
+            "kind": "warning"
+          }
+        ],
+        "status": "filled",
+        "source_url": "https://www.fda.gov/datatables/views/ajax?search_api_fulltext=Lean%20Rx&length=100&start=0&view_display_id=warning_letter_solr_block&view_name=warning_letter_solr_index",
+        "checked_at": "2026-12-10",
+        "quote": "Lean Rx, Inc. dba SkinnyRx | False & Misleading Claims/Misbranded (Telehealth)",
+        "read_method": "api",
+        "note": "Letter MARCS-CMS 717989, posted 03/03/2026, no close-out shown. About https://skinnyrx.com reviewed in December 2025: vial labels showing \"SkinnyRx\" suggested SkinnyRx is the compounder \"when in fact it is not\", and claims such as \"It contains the same active ingredient as FDA-approved medications\". Queries \"SkinnyRx\", \"Skinny Rx\", \"Lean Rx\" each return only this letter; \"LeanRx\" and \"skinnyrx.com\" 0."
+      },
+      "providers": [
+        {
+          "id": "skinnyrx",
+          "name": "SkinnyRx",
+          "kind": "telehealth",
+          "review_url": "https://priceandsource.com/glp-1/skinnyrx-review/"
+        }
+      ]
+    },
+    {
+      "id": "sprout-health",
+      "name": "Sprout Health",
+      "legal_entity": {
+        "value": "Sprout Health Partners LLC",
+        "status": "filled",
+        "source_url": "https://joinsprouthealth.com/terms-and-conditions/",
+        "checked_at": "2026-12-11",
+        "quote": "Welcome to Sprout Health Partners LLC",
+        "read_method": "http",
+        "note": "Footer on every page: \"© sprout health partners llc\", with 9801 Westheimer Road Suite 300, Houston, TX, 77042 and +1 (833) 496-4020. The refund, privacy and HIPAA pages spell it \"Sprouth Health Partners LLC\" (extra h). The FDA warning letter is addressed to \"Sprout Health Partners LLC dba Sprout Health\". BBB lists the business as a Limited Liability Company incorporated 2/5/2025 in Encinitas, CA. The terms page has no revision date."
+      },
+      "parent_or_owner": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://joinsprouthealth.com/terms-and-conditions/",
+        "checked_at": "2026-12-11",
+        "quote": null,
+        "read_method": "http",
+        "note": "No parent or owner named on the terms, privacy, HIPAA or about pages."
+      },
+      "pharmacies": {
+        "value": [
+          {
+            "name": "Foothills Pharmacy"
+          },
+          {
+            "name": "Promise Pharmacy"
+          }
+        ],
+        "status": "filled",
+        "source_url": "https://joinsprouthealth.com/terms-and-conditions/",
+        "checked_at": "2026-12-11",
+        "quote": "Foothills Pharmacy: | Promise Pharmacy:",
+        "read_method": "http",
+        "note": "Named only as e-mail contacts under \"29. EXTERNAL SERVICES CONTACTS\" in the terms (and under \"External services contact\" in the HIPAA notice), next to MDI (MD Integrations). The pages do not say which pharmacy fills which product or state, and no page says outright that these two fill the GLP-1 orders. Sprout's Help Center article \"Compounding Pharmacy Information\" says its partner pharmacies \"Operate as 503A compounding pharmacies\" without naming them. No city or state is given for either, so no location or type is recorded here (type and category for the pharmacy records need FDA/state checks by the lead)."
+      },
+      "states": {
+        "value": [
+          "AK",
+          "AZ",
+          "CO",
+          "CT",
+          "DE",
+          "FL",
+          "GA",
+          "HI",
+          "ID",
+          "IL",
+          "IN",
+          "IA",
+          "KS",
+          "KY",
+          "ME",
+          "MD",
+          "MA",
+          "MI",
+          "MN",
+          "MO",
+          "MT",
+          "NE",
+          "NV",
+          "NH",
+          "NJ",
+          "NM",
+          "NY",
+          "NC",
+          "OH",
+          "OK",
+          "OR",
+          "PA",
+          "RI",
+          "SC",
+          "SD",
+          "TN",
+          "TX",
+          "UT",
+          "VT",
+          "VA",
+          "WA",
+          "WV",
+          "WI",
+          "WY"
+        ],
+        "status": "conflict",
+        "source_url": "https://joinsprouthealth.com/terms-and-conditions/",
+        "checked_at": "2026-12-11",
+        "quote": "Our services are available to patients in all U.S. states, except: AL, AR, MS, LA, CA, ND.",
+        "read_method": "http",
+        "note": "Value is the 44-state list the terms print under \"We currently serve the following states\" (all but AL, AR, CA, LA, MS, ND; DC not mentioned). Sprout's own pages disagree: (1) the privacy policy says \"Our services are available to patients in all 50 U.S. states, including:\" and lists AL, AR, CA, LA, MS, ND too (https://joinsprouthealth.com/privacy-policy/); (2) the tirzepatide product pages say \"our partner pharmacies are unable to ship to Arkansas, Kansas, or New Mexico\" (https://joinsprouthealth.com/tirzepatide-weightloss/), yet the terms list KS and NM as served; (3) the older /start-weightloss page says \"5000+ patients in 50 states\"."
+      },
+      "fda_letters": {
+        "value": [
+          {
+            "date": "2025-09-09",
+            "subject": "Unlawful Sale of Unapproved and Misbranded Drugs to United States Consumers Over the Internet (Telehealth)",
+            "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/sprout-health-partners-llc-dba-sprout-health-715879-09092025",
+            "addressed_to": "Sprout Health Partners LLC dba Sprout Health",
+            "kind": "warning"
+          }
+        ],
+        "status": "filled",
+        "source_url": "https://www.fda.gov/datatables/views/ajax?search_api_fulltext=Sprout%20Health%20Partners&length=100&start=0&view_display_id=warning_letter_solr_block&view_name=warning_letter_solr_index",
+        "checked_at": "2026-12-11",
+        "quote": "Sprout Health Partners LLC dba Sprout Health | Unlawful Sale of Unapproved and Misbranded Drugs to United States Consumers Over the Internet (Telehealth)",
+        "read_method": "api",
+        "note": "Warning letter MARCS-CMS 715879 dated September 9, 2025, posted 09/16/2025, issuing office CDER, to https://joinsprouthealth.com. FDA reviewed the site in August 2025 and cites one claim, \"GLP-1 medications are FDA-approved and backed by extensive clinical research\", as false or misleading for compounded semaglutide and tirzepatide (misbranded under 502(a) and 502(bb)). The letter page shows no close-out letter (checked 2026-12-11). That sentence was not found on the pages read on 2026-12-11. Queries \"Sprout Health Partners\" (1 hit), \"Sprout Health\" (this letter plus unrelated food firms), \"Sprout\", \"joinsprouthealth\" (0 hits)."
+      },
+      "providers": [
+        {
+          "id": "sprout-health",
+          "name": "Sprout Health",
+          "kind": "telehealth",
+          "review_url": "https://priceandsource.com/glp-1/sprout-health-review/"
+        }
+      ]
+    },
+    {
+      "id": "trimrx",
+      "name": "TrimRx",
+      "legal_entity": {
+        "value": "Metafit Pharma Solutions LLC (dba TrimRx)",
+        "status": "filled",
+        "source_url": "https://trimrx.com/privacy-policy",
+        "checked_at": "2026-12-06",
+        "quote": "This Privacy Notice describes how Metafit Pharma Solutions LLC (dba TrimRx) uses, discloses, and protects the personal information we collect through the TrimRx website, TrimRx.com.",
+        "read_method": "rendered"
+      },
+      "parent_or_owner": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://trimrx.com/terms-and-conditions",
+        "checked_at": "2026-12-06",
+        "quote": null,
+        "read_method": "rendered"
+      },
+      "pharmacies": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://trimrx.com/safety-information",
+        "checked_at": "2026-12-09",
+        "quote": "These medications are prepared and shipped directly to users by state-licensed sterile compounding pharmacies.",
+        "read_method": "rendered",
+        "note": "Unchanged. Re-read 2026-12-09: safety-information, terms-and-conditions ('prepared and shipped by an independent, state-licensed compounding pharmacy'), faqs, help, hipaa-privacy-policy, home (rendered HTML)."
+      },
+      "states": {
+        "value": [
+          "AL",
+          "AK",
+          "AZ",
+          "AR",
+          "CA",
+          "CO",
+          "CT",
+          "DE",
+          "FL",
+          "GA",
+          "HI",
+          "ID",
+          "IL",
+          "IN",
+          "IA",
+          "KS",
+          "KY",
+          "LA",
+          "ME",
+          "MD",
+          "MA",
+          "MI",
+          "MN",
+          "MS",
+          "MO",
+          "MT",
+          "NE",
+          "NV",
+          "NH",
+          "NJ",
+          "NM",
+          "NY",
+          "NC",
+          "ND",
+          "OH",
+          "OK",
+          "OR",
+          "PA",
+          "RI",
+          "SC",
+          "SD",
+          "TN",
+          "TX",
+          "UT",
+          "VT",
+          "VA",
+          "WA",
+          "WV",
+          "WI",
+          "WY"
+        ],
+        "status": "filled",
+        "source_url": "https://trimrx.com/terms-and-conditions",
+        "checked_at": "2026-12-06",
+        "quote": "Our products and services are available only within the 50 states of the United States of America.",
+        "read_method": "rendered",
+        "note": "\"the 50 states of the United States\" (DC and territories not mentioned); no list of excluded states"
+      },
+      "fda_letters": {
+        "value": [],
+        "status": "filled",
+        "source_url": "https://www.fda.gov/datatables/views/ajax?search_api_fulltext=TrimRx&length=100&start=0&view_display_id=warning_letter_solr_block&view_name=warning_letter_solr_index&draw=1",
+        "checked_at": "2026-12-09",
+        "quote": "\"recordsFiltered\": 0 (FDA warning-letter index, queries listed in note)",
+        "read_method": "api",
+        "note": "None found."
+      },
+      "providers": [
+        {
+          "id": "trimrx",
+          "name": "TrimRx",
+          "kind": "telehealth",
+          "review_url": "https://priceandsource.com/glp-1/trimrx-review/"
+        }
+      ]
+    },
+    {
+      "id": "wellorithm",
+      "name": "Wellorithm",
+      "legal_entity": {
+        "value": "Wellorithm Inc.",
+        "status": "filled",
+        "source_url": "https://wellorithm.com/terms-conditions",
+        "checked_at": "2026-12-10",
+        "quote": "Wellorithm Inc., doing business as Wellorithm",
+        "read_method": "http",
+        "note": "Terms \"Last Updated October 30, 2026\", legal notice address 7931 NW 68th Street, Miami, FL 33166; governing law New York. The clinical providers are \"identified during enrollment and clinical care\", not on the public pages."
+      },
+      "parent_or_owner": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://wellorithm.com/terms-conditions",
+        "checked_at": "2026-12-10",
+        "quote": null,
+        "read_method": "http"
+      },
+      "pharmacies": {
+        "value": null,
+        "status": "not_published",
+        "source_url": "https://wellorithm.com/terms-conditions",
+        "checked_at": "2026-12-10",
+        "quote": "Prescription dispensing is performed by the pharmacy identified in connection with your prescription.",
+        "read_method": "http",
+        "note": "No pharmacy named on the home, pricing, about, terms or privacy pages. The pricing page says only \"Compounded medications are prepared by a compounding pharmacy\"."
+      },
+      "states": {
+        "value": "all_50_plus_dc",
+        "status": "filled",
+        "source_url": "https://wellorithm.com/pricing",
+        "checked_at": "2026-12-10",
+        "quote": "Available in all 50 U.S. states + D.C.",
+        "read_method": "http",
+        "note": "Home FAQ: \"Wellorithm is available in 50 states plus D.C across the U.S.\" The terms add that availability depends on where the treating professional and dispensing pharmacy are authorized."
+      },
+      "fda_letters": {
+        "value": [],
+        "status": "filled",
+        "source_url": "https://www.fda.gov/datatables/views/ajax?search_api_fulltext=Wellorithm&length=100&start=0&view_display_id=warning_letter_solr_block&view_name=warning_letter_solr_index",
+        "checked_at": "2026-12-10",
+        "quote": "\"recordsFiltered\": 0",
+        "read_method": "api",
+        "note": "None found for \"Wellorithm\"."
+      },
+      "providers": [
+        {
+          "id": "wellorithm",
+          "name": "Wellorithm",
+          "kind": "telehealth",
+          "review_url": "https://priceandsource.com/glp-1/wellorithm-review/"
+        }
+      ]
+    }
+  ]
+}
