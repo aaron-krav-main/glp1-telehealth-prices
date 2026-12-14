@@ -20,7 +20,7 @@ Data as of 2026-12-14 (latest check in the files). Each price is what the provid
 
 ### Lowest month-to-month price per drug
 
-Month-to-month plans only, from prices checked in the 21 days up to 2026-12-14, as on the site's cheapest pages.
+Month-to-month plans only, from prices checked in the last 21 days, as on the site's cheapest pages.
 
 | Drug | Lowest | Provider | Checked | Providers with a price |
 |---|---|---|---|---|
@@ -125,7 +125,7 @@ Price per month on the plan shown; a longer plan is usually billed up front.
 
 | File | What it holds |
 |---|---|
-| [`data/lowest-monthly-prices.csv`](data/lowest-monthly-prices.csv) | One row per provider and drug: price per month, dose, plan, check date, link to the provider's review |
+| [`data/monthly-prices.csv`](data/monthly-prices.csv) | One row per provider and drug: price per month on the provider's shortest plan (which can be longer than a month: see the plan column), dose, check date, link to the provider's review; empty price with a note where none is published |
 | [`data/prices.json`](data/prices.json) | Every price on the site with its kind (monthly, first period, billed up front, advertised, membership fee, 12-month total), dose, plan, source page and check date |
 | [`data/companies.json`](data/companies.json) | The company behind each provider: legal entity, pharmacies, states served, FDA warning and untitled letters, each with source and date |
 | [`data/openapi.json`](data/openapi.json) | OpenAPI 3.1 description of both JSON files |

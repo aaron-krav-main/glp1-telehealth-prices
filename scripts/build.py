@@ -37,6 +37,7 @@ DRUGS = {
 }
 ORDER = list(DRUGS)
 MONTH_TO_MONTH = {"monthly", "1-month"}
+KNOWN_PLANS = MONTH_TO_MONTH | {"3-month", "6-month", "12-month", "yearly membership", "plan", ""}
 FRESH_DAYS = 21  # the site never uses an older price as a cheapest answer
 
 
@@ -58,8 +59,17 @@ def comparable(raw: bytes | None, name: str):
     return doc
 
 
-def drug(product: str) -> tuple[str, bool]:
-    return DRUGS.get(product, (product, "compounded" in product))
+def compounded_flag(r: dict, known: bool | None) -> str:
+    flag = r.get("compounded")
+    if flag is None:
+        flag = known
+    return "unknown" if flag is None else ("yes" if flag else "no")
+
+
+def drug(product: str) -> tuple[str, bool | None]:
+    if product not in DRUGS:
+        print(f"warning: unknown product id {product}", file=sys.stderr)
+    return DRUGS.get(product, (product, None))
 
 
 def rows(prices: dict) -> list[dict]:
@@ -70,7 +80,7 @@ def rows(prices: dict) -> list[dict]:
             out.append({
                 "provider": p["name"],
                 "drug": name,
-                "compounded_not_fda_approved": "yes" if r.get("compounded", compounded) else "no",
+                "compounded_not_fda_approved": compounded_flag(r, compounded),
                 "usd_per_month": r["usd"],
                 "note": r.get("note") or "",
                 "dose": (r.get("dose") or "").replace("\u2013", " to ").replace("\u2014", " to "),
@@ -79,9 +89,26 @@ def rows(prices: dict) -> list[dict]:
                 "review_url": p.get("review_url") or "",
                 "product_id": r["product"],
             })
+    for x in out:
+        if x["plan"] not in KNOWN_PLANS:
+            print(f"warning: unknown plan {x['plan']!r} ({x['provider']}): left out of the lowest table", file=sys.stderr)
     out.sort(key=lambda x: (ORDER.index(x["product_id"]) if x["product_id"] in ORDER else 99,
                             x["usd_per_month"] is None, x["usd_per_month"] or 0, x["provider"]))
     return out
+
+
+def gap_label(r: dict) -> str:
+    """The site's wording for a missing price, only when its note says which gap it is."""
+    note = (r.get("note") or "").lower()
+    if "not published" in note:
+        return f"Not published by {r['provider']}"
+    if "intake" in note:
+        return f"Shown by {r['provider']} only after the medical intake"
+    return "No price recorded" + (f" ({esc(r['note'])})" if r.get("note") else "")
+
+
+def esc(s) -> str:
+    return str(s).replace("|", "\\|").replace("\n", " ").replace("\r", " ")
 
 
 def money(v) -> str:
@@ -100,8 +127,7 @@ def tables(prices: dict, flat: list[dict]) -> str:
         "",
         "### Lowest month-to-month price per drug",
         "",
-        f"Month-to-month plans only, from prices checked in the {FRESH_DAYS} days up to {prices['generated_on']}, "
-        "as on the site's cheapest pages.",
+        f"Month-to-month plans only, from prices checked in the last {FRESH_DAYS} days, as on the site's cheapest pages.",
         "",
         "| Drug | Lowest | Provider | Checked | Providers with a price |",
         "|---|---|---|---|---|",
@@ -116,7 +142,7 @@ def tables(prices: dict, flat: list[dict]) -> str:
         best = min(by_drug[pid], key=lambda r: (r["usd_per_month"], r["provider"]))
         label = best["drug"] + (" (compounded, not FDA-approved)" if best["compounded_not_fda_approved"] == "yes"
                                 and "Compounded" not in best["drug"] else "")
-        lines.append(f"| {label} | {money(best['usd_per_month'])} | [{best['provider']}]({best['review_url']}) "
+        lines.append(f"| {esc(label)} | {money(best['usd_per_month'])} | [{esc(best['provider'])}]({best['review_url']}) "
                      f"| {best['checked_at']} | {len(by_drug[pid])} |")
     lines += [
         "",
@@ -128,9 +154,9 @@ def tables(prices: dict, flat: list[dict]) -> str:
         "|---|---|---|---|---|---|",
     ]
     for r in flat:
-        price = money(r["usd_per_month"]) or f"Not published by {r['provider']}"
-        lines.append(f"| [{r['provider']}]({r['review_url']}) | {r['drug']} | {price} "
-                     f"| {r['dose']} | {r['plan']} | {r['checked_at']} |")
+        price = money(r["usd_per_month"]) or gap_label(r)
+        lines.append(f"| [{esc(r['provider'])}]({r['review_url']}) | {esc(r['drug'])} | {price} "
+                     f"| {esc(r['dose'])} | {esc(r['plan'])} | {r['checked_at']} |")
     return "\n".join(lines)
 
 
@@ -142,12 +168,22 @@ def main() -> None:
     prices = json.loads(fresh["prices.json"])
     if not prices.get("providers"):
         sys.exit("prices.json has no providers: refusing to overwrite")
+    for n, key in (("companies.json", "companies"), ("openapi.json", "openapi")):
+        if key not in json.loads(fresh[n]):
+            sys.exit(f"{n} has no '{key}': refusing to overwrite")
+    old = DATA / "prices.json"
+    if old.exists():
+        before = len(json.loads(old.read_bytes()).get("providers", []))
+        if len(prices["providers"]) < 0.8 * before:
+            sys.exit(f"providers fell from {before} to {len(prices['providers'])}: refusing to overwrite")
     flat = rows(prices)
+    if not flat:
+        sys.exit("no price rows: refusing to overwrite")
     readme = ROOT / "README.md"
     text = readme.read_text()
     new = re.sub(r"(<!-- DATA:START -->).*?(<!-- DATA:END -->)",
                  lambda m: m.group(1) + "\n" + tables(prices, flat) + "\n" + m.group(2), text, flags=re.S)
-    if not changed and new == text and (DATA / "lowest-monthly-prices.csv").exists():
+    if not changed and new == text and (DATA / "monthly-prices.csv").exists():
         print("no change in the data")
         return
     for n in FILES:
@@ -156,7 +192,7 @@ def main() -> None:
     w = csv.DictWriter(buf, fieldnames=list(flat[0].keys()), lineterminator="\n")
     w.writeheader()
     w.writerows(flat)
-    (DATA / "lowest-monthly-prices.csv").write_text(buf.getvalue())
+    (DATA / "monthly-prices.csv").write_text(buf.getvalue())
     readme.write_text(new)
     print("updated:", ", ".join(changed) or "first build")
 
