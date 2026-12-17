@@ -2,8 +2,8 @@
   "site": "Price & Source",
   "url": "https://priceandsource.com",
   "currency": "USD",
-  "generated_on": "2026-12-15",
-  "latest_check": "2026-12-15",
+  "generated_on": "2026-12-17",
+  "latest_check": "2026-12-17",
   "notes": [
     "\"real_monthly\": the ongoing medication price of one observation plus its monthly fees on top (the highest dose on the shortest plan is the price shown as \"what you pay each month\").",
     "\"first_period\": what a provider charges for the first period of a plan that includes the medication.",
@@ -20368,6 +20368,414 @@
       "source_url": "https://healthrx.com/products/tirzepatide",
       "usd": 129
     },
+    "real:obs-2026-12-17-embody-0001": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-17",
+      "provider": "embody",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-17-embody-0001",
+      "dose": "all doses",
+      "plan": "monthly",
+      "medication_included": true,
+      "source_url": "https://joinem.co/pages/terms-conditions",
+      "usd": 79
+    },
+    "first:obs-2026-12-17-embody-0001": {
+      "kind": "first_period",
+      "checked_at": "2026-12-17",
+      "provider": "embody",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-17-embody-0001",
+      "dose": "all doses",
+      "plan": "monthly",
+      "medication_included": true,
+      "source_url": "https://joinem.co/pages/terms-conditions",
+      "usd": 79
+    },
+    "real:obs-2026-12-17-embody-0002": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-17",
+      "provider": "embody",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-17-embody-0002",
+      "dose": "all doses",
+      "plan": "3-month",
+      "medication_included": true,
+      "source_url": "https://joinem.co/pages/terms-conditions",
+      "usd": 69
+    },
+    "first:obs-2026-12-17-embody-0002": {
+      "kind": "first_period",
+      "checked_at": "2026-12-17",
+      "provider": "embody",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-17-embody-0002",
+      "dose": "all doses",
+      "plan": "3-month",
+      "medication_included": true,
+      "source_url": "https://joinem.co/pages/terms-conditions",
+      "usd": 69
+    },
+    "upfront:obs-2026-12-17-embody-0002": {
+      "kind": "billed_upfront",
+      "checked_at": "2026-12-17",
+      "provider": "embody",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-17-embody-0002",
+      "dose": "all doses",
+      "plan": "3-month",
+      "medication_included": true,
+      "source_url": "https://joinem.co/pages/terms-conditions",
+      "usd": 207
+    },
+    "real:obs-2026-12-17-embody-0003": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-17",
+      "provider": "embody",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-17-embody-0003",
+      "dose": "all doses",
+      "plan": "6-month",
+      "medication_included": true,
+      "source_url": "https://joinem.co/pages/terms-conditions",
+      "usd": 59
+    },
+    "first:obs-2026-12-17-embody-0003": {
+      "kind": "first_period",
+      "checked_at": "2026-12-17",
+      "provider": "embody",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-17-embody-0003",
+      "dose": "all doses",
+      "plan": "6-month",
+      "medication_included": true,
+      "source_url": "https://joinem.co/pages/terms-conditions",
+      "usd": 59
+    },
+    "upfront:obs-2026-12-17-embody-0003": {
+      "kind": "billed_upfront",
+      "checked_at": "2026-12-17",
+      "provider": "embody",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-17-embody-0003",
+      "dose": "all doses",
+      "plan": "6-month",
+      "medication_included": true,
+      "source_url": "https://joinem.co/pages/terms-conditions",
+      "usd": 354
+    },
+    "real:obs-2026-12-17-embody-0004": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-17",
+      "provider": "embody",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-17-embody-0004",
+      "dose": "all doses",
+      "plan": "12-month",
+      "medication_included": true,
+      "source_url": "https://joinem.co/pages/terms-conditions",
+      "usd": 49
+    },
+    "first:obs-2026-12-17-embody-0004": {
+      "kind": "first_period",
+      "checked_at": "2026-12-17",
+      "provider": "embody",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-17-embody-0004",
+      "dose": "all doses",
+      "plan": "12-month",
+      "medication_included": true,
+      "source_url": "https://joinem.co/pages/terms-conditions",
+      "usd": 49
+    },
+    "upfront:obs-2026-12-17-embody-0004": {
+      "kind": "billed_upfront",
+      "checked_at": "2026-12-17",
+      "provider": "embody",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-17-embody-0004",
+      "dose": "all doses",
+      "plan": "12-month",
+      "medication_included": true,
+      "source_url": "https://joinem.co/pages/terms-conditions",
+      "usd": 588
+    },
+    "real:obs-2026-12-17-embody-0005": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-17",
+      "provider": "embody",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-17-embody-0005",
+      "dose": "all doses",
+      "plan": "monthly",
+      "medication_included": true,
+      "source_url": "https://joinem.co/pages/terms-conditions",
+      "usd": 129
+    },
+    "first:obs-2026-12-17-embody-0005": {
+      "kind": "first_period",
+      "checked_at": "2026-12-17",
+      "provider": "embody",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-17-embody-0005",
+      "dose": "all doses",
+      "plan": "monthly",
+      "medication_included": true,
+      "source_url": "https://joinem.co/pages/terms-conditions",
+      "usd": 129
+    },
+    "real:obs-2026-12-17-embody-0006": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-17",
+      "provider": "embody",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-17-embody-0006",
+      "dose": "all doses",
+      "plan": "3-month",
+      "medication_included": true,
+      "source_url": "https://joinem.co/pages/terms-conditions",
+      "usd": 119
+    },
+    "first:obs-2026-12-17-embody-0006": {
+      "kind": "first_period",
+      "checked_at": "2026-12-17",
+      "provider": "embody",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-17-embody-0006",
+      "dose": "all doses",
+      "plan": "3-month",
+      "medication_included": true,
+      "source_url": "https://joinem.co/pages/terms-conditions",
+      "usd": 119
+    },
+    "upfront:obs-2026-12-17-embody-0006": {
+      "kind": "billed_upfront",
+      "checked_at": "2026-12-17",
+      "provider": "embody",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-17-embody-0006",
+      "dose": "all doses",
+      "plan": "3-month",
+      "medication_included": true,
+      "source_url": "https://joinem.co/pages/terms-conditions",
+      "usd": 357
+    },
+    "real:obs-2026-12-17-embody-0007": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-17",
+      "provider": "embody",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-17-embody-0007",
+      "dose": "all doses",
+      "plan": "6-month",
+      "medication_included": true,
+      "source_url": "https://joinem.co/pages/terms-conditions",
+      "usd": 109
+    },
+    "first:obs-2026-12-17-embody-0007": {
+      "kind": "first_period",
+      "checked_at": "2026-12-17",
+      "provider": "embody",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-17-embody-0007",
+      "dose": "all doses",
+      "plan": "6-month",
+      "medication_included": true,
+      "source_url": "https://joinem.co/pages/terms-conditions",
+      "usd": 109
+    },
+    "upfront:obs-2026-12-17-embody-0007": {
+      "kind": "billed_upfront",
+      "checked_at": "2026-12-17",
+      "provider": "embody",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-17-embody-0007",
+      "dose": "all doses",
+      "plan": "6-month",
+      "medication_included": true,
+      "source_url": "https://joinem.co/pages/terms-conditions",
+      "usd": 654
+    },
+    "real:obs-2026-12-17-embody-0008": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-17",
+      "provider": "embody",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-17-embody-0008",
+      "dose": "all doses",
+      "plan": "12-month",
+      "medication_included": true,
+      "source_url": "https://joinem.co/pages/terms-conditions",
+      "usd": 99
+    },
+    "first:obs-2026-12-17-embody-0008": {
+      "kind": "first_period",
+      "checked_at": "2026-12-17",
+      "provider": "embody",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-17-embody-0008",
+      "dose": "all doses",
+      "plan": "12-month",
+      "medication_included": true,
+      "source_url": "https://joinem.co/pages/terms-conditions",
+      "usd": 99
+    },
+    "upfront:obs-2026-12-17-embody-0008": {
+      "kind": "billed_upfront",
+      "checked_at": "2026-12-17",
+      "provider": "embody",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-17-embody-0008",
+      "dose": "all doses",
+      "plan": "12-month",
+      "medication_included": true,
+      "source_url": "https://joinem.co/pages/terms-conditions",
+      "usd": 1188
+    },
+    "real:obs-2026-12-17-shed-0001": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-17",
+      "provider": "shed",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-17-shed-0001",
+      "dose": "not stated",
+      "plan": "monthly",
+      "medication_included": true,
+      "source_url": "https://www.tryshed.com/products/compounded-semaglutide-injections",
+      "usd": 129
+    },
+    "first:obs-2026-12-17-shed-0001": {
+      "kind": "first_period",
+      "checked_at": "2026-12-17",
+      "provider": "shed",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-17-shed-0001",
+      "dose": "not stated",
+      "plan": "monthly",
+      "medication_included": true,
+      "source_url": "https://www.tryshed.com/products/compounded-semaglutide-injections",
+      "usd": 129
+    },
+    "upfront:obs-2026-12-17-shed-0001": {
+      "kind": "billed_upfront",
+      "checked_at": "2026-12-17",
+      "provider": "shed",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-17-shed-0001",
+      "dose": "not stated",
+      "plan": "monthly",
+      "medication_included": true,
+      "source_url": "https://www.tryshed.com/products/compounded-semaglutide-injections",
+      "usd": 129
+    },
+    "real:obs-2026-12-17-shed-0004": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-17",
+      "provider": "shed",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-17-shed-0004",
+      "dose": "not stated",
+      "plan": "2-month",
+      "medication_included": true,
+      "source_url": "https://www.tryshed.com/products/compounded-semaglutide-injections",
+      "usd": 119
+    },
+    "first:obs-2026-12-17-shed-0004": {
+      "kind": "first_period",
+      "checked_at": "2026-12-17",
+      "provider": "shed",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-17-shed-0004",
+      "dose": "not stated",
+      "plan": "2-month",
+      "medication_included": true,
+      "source_url": "https://www.tryshed.com/products/compounded-semaglutide-injections",
+      "usd": 119
+    },
+    "upfront:obs-2026-12-17-shed-0004": {
+      "kind": "billed_upfront",
+      "checked_at": "2026-12-17",
+      "provider": "shed",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-17-shed-0004",
+      "dose": "not stated",
+      "plan": "2-month",
+      "medication_included": true,
+      "source_url": "https://www.tryshed.com/products/compounded-semaglutide-injections",
+      "usd": 238
+    },
+    "real:obs-2026-12-17-shed-0005": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-17",
+      "provider": "shed",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-17-shed-0005",
+      "dose": "all doses",
+      "plan": "monthly",
+      "medication_included": true,
+      "source_url": "https://www.tryshed.com/products/compounded-tirzepatide-injections",
+      "usd": 149
+    },
+    "first:obs-2026-12-17-shed-0005": {
+      "kind": "first_period",
+      "checked_at": "2026-12-17",
+      "provider": "shed",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-17-shed-0005",
+      "dose": "all doses",
+      "plan": "monthly",
+      "medication_included": true,
+      "source_url": "https://www.tryshed.com/products/compounded-tirzepatide-injections",
+      "usd": 149
+    },
+    "upfront:obs-2026-12-17-shed-0005": {
+      "kind": "billed_upfront",
+      "checked_at": "2026-12-17",
+      "provider": "shed",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-17-shed-0005",
+      "dose": "all doses",
+      "plan": "monthly",
+      "medication_included": true,
+      "source_url": "https://www.tryshed.com/products/compounded-tirzepatide-injections",
+      "usd": 149
+    },
+    "real:obs-2026-12-17-shed-0008": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-17",
+      "provider": "shed",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-17-shed-0008",
+      "dose": "all doses",
+      "plan": "2-month",
+      "medication_included": true,
+      "source_url": "https://www.tryshed.com/products/compounded-tirzepatide-injections",
+      "usd": 139
+    },
+    "first:obs-2026-12-17-shed-0008": {
+      "kind": "first_period",
+      "checked_at": "2026-12-17",
+      "provider": "shed",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-17-shed-0008",
+      "dose": "all doses",
+      "plan": "2-month",
+      "medication_included": true,
+      "source_url": "https://www.tryshed.com/products/compounded-tirzepatide-injections",
+      "usd": 139
+    },
+    "upfront:obs-2026-12-17-shed-0008": {
+      "kind": "billed_upfront",
+      "checked_at": "2026-12-17",
+      "provider": "shed",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-17-shed-0008",
+      "dose": "all doses",
+      "plan": "2-month",
+      "medication_included": true,
+      "source_url": "https://www.tryshed.com/products/compounded-tirzepatide-injections",
+      "usd": 278
+    },
     "from:arbor": {
       "usd": 89,
       "kind": "advertised_from",
@@ -20641,7 +21049,7 @@
     "from:shed": {
       "usd": 159,
       "kind": "advertised_from",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-17",
       "provider": "shed",
       "product": null,
       "observation": null,
@@ -20753,26 +21161,26 @@
     "year:embody:tirzepatide-compounded-injection:monthly": {
       "usd": 1548,
       "kind": "twelve_month",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-17",
       "provider": "embody",
       "product": "tirzepatide-compounded-injection",
       "observation": null,
       "plan": "monthly",
       "parts": [
-        "obs-2026-12-09-embody-0005"
+        "obs-2026-12-17-embody-0005"
       ],
       "source_url": "https://joinem.co/pages/terms-conditions"
     },
     "year:embody:tirzepatide-compounded-injection:12-month": {
       "usd": 1188,
       "kind": "twelve_month",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-17",
       "provider": "embody",
       "product": "tirzepatide-compounded-injection",
       "observation": null,
       "plan": "12-month",
       "parts": [
-        "obs-2026-12-09-embody-0008"
+        "obs-2026-12-17-embody-0008"
       ],
       "source_url": "https://joinem.co/pages/terms-conditions"
     },
@@ -20866,6 +21274,32 @@
         "obs-2026-12-10-skinnyrx-0004"
       ],
       "source_url": "https://skinnyrx.com/shop/tirzepatide-injectable"
+    },
+    "year:shed:tirzepatide-compounded-injection:monthly": {
+      "usd": 1788,
+      "kind": "twelve_month",
+      "checked_at": "2026-12-17",
+      "provider": "shed",
+      "product": "tirzepatide-compounded-injection",
+      "observation": null,
+      "plan": "monthly",
+      "parts": [
+        "obs-2026-12-17-shed-0005"
+      ],
+      "source_url": "https://www.tryshed.com/products/compounded-tirzepatide-injections"
+    },
+    "year:shed:tirzepatide-compounded-injection:2-month": {
+      "usd": 1668,
+      "kind": "twelve_month",
+      "checked_at": "2026-12-17",
+      "provider": "shed",
+      "product": "tirzepatide-compounded-injection",
+      "observation": null,
+      "plan": "2-month",
+      "parts": [
+        "obs-2026-12-17-shed-0008"
+      ],
+      "source_url": "https://www.tryshed.com/products/compounded-tirzepatide-injections"
     },
     "year:coivas:tirzepatide-compounded-injection:monthly": {
       "usd": 2318,
@@ -20983,32 +21417,6 @@
         "obs-2026-12-09-mochi-0021"
       ],
       "source_url": "https://joinmochi.com/medications/compounded-tirzepatide"
-    },
-    "year:shed:tirzepatide-compounded-injection:monthly": {
-      "usd": 3588,
-      "kind": "twelve_month",
-      "checked_at": "2026-12-09",
-      "provider": "shed",
-      "product": "tirzepatide-compounded-injection",
-      "observation": null,
-      "plan": "monthly",
-      "parts": [
-        "obs-2026-12-09-shed-0005"
-      ],
-      "source_url": "https://www.tryshed.com/products/compounded-tirzepatide-injections"
-    },
-    "year:shed:tirzepatide-compounded-injection:12-month": {
-      "usd": 2868,
-      "kind": "twelve_month",
-      "checked_at": "2026-12-09",
-      "provider": "shed",
-      "product": "tirzepatide-compounded-injection",
-      "observation": null,
-      "plan": "12-month",
-      "parts": [
-        "obs-2026-12-09-shed-0007"
-      ],
-      "source_url": "https://www.tryshed.com/products/compounded-tirzepatide-injections"
     },
     "year:remedy-meds:tirzepatide-compounded-injection:monthly": {
       "usd": 3588,
@@ -21216,26 +21624,26 @@
     "year:embody:semaglutide-compounded-injection:monthly": {
       "usd": 948,
       "kind": "twelve_month",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-17",
       "provider": "embody",
       "product": "semaglutide-compounded-injection",
       "observation": null,
       "plan": "monthly",
       "parts": [
-        "obs-2026-12-09-embody-0001"
+        "obs-2026-12-17-embody-0001"
       ],
       "source_url": "https://joinem.co/pages/terms-conditions"
     },
     "year:embody:semaglutide-compounded-injection:12-month": {
       "usd": 588,
       "kind": "twelve_month",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-17",
       "provider": "embody",
       "product": "semaglutide-compounded-injection",
       "observation": null,
       "plan": "12-month",
       "parts": [
-        "obs-2026-12-09-embody-0004"
+        "obs-2026-12-17-embody-0004"
       ],
       "source_url": "https://joinem.co/pages/terms-conditions"
     },
@@ -21303,6 +21711,32 @@
         "obs-2026-12-10-bodybuilding-health-0004"
       ],
       "source_url": "https://bbhealthplus.com/"
+    },
+    "year:shed:semaglutide-compounded-injection:monthly": {
+      "usd": 1548,
+      "kind": "twelve_month",
+      "checked_at": "2026-12-17",
+      "provider": "shed",
+      "product": "semaglutide-compounded-injection",
+      "observation": null,
+      "plan": "monthly",
+      "parts": [
+        "obs-2026-12-17-shed-0001"
+      ],
+      "source_url": "https://www.tryshed.com/products/compounded-semaglutide-injections"
+    },
+    "year:shed:semaglutide-compounded-injection:2-month": {
+      "usd": 1428,
+      "kind": "twelve_month",
+      "checked_at": "2026-12-17",
+      "provider": "shed",
+      "product": "semaglutide-compounded-injection",
+      "observation": null,
+      "plan": "2-month",
+      "parts": [
+        "obs-2026-12-17-shed-0004"
+      ],
+      "source_url": "https://www.tryshed.com/products/compounded-semaglutide-injections"
     },
     "year:coivas:semaglutide-compounded-injection:monthly": {
       "usd": 1758,
@@ -21381,32 +21815,6 @@
         "obs-2026-12-10-arbor-0004"
       ],
       "source_url": "https://startarbor.com/"
-    },
-    "year:shed:semaglutide-compounded-injection:monthly": {
-      "usd": 2388,
-      "kind": "twelve_month",
-      "checked_at": "2026-12-09",
-      "provider": "shed",
-      "product": "semaglutide-compounded-injection",
-      "observation": null,
-      "plan": "monthly",
-      "parts": [
-        "obs-2026-12-09-shed-0001"
-      ],
-      "source_url": "https://www.tryshed.com/products/compounded-semaglutide-injections"
-    },
-    "year:shed:semaglutide-compounded-injection:12-month": {
-      "usd": 1908,
-      "kind": "twelve_month",
-      "checked_at": "2026-12-09",
-      "provider": "shed",
-      "product": "semaglutide-compounded-injection",
-      "observation": null,
-      "plan": "12-month",
-      "parts": [
-        "obs-2026-12-09-shed-0003"
-      ],
-      "source_url": "https://www.tryshed.com/products/compounded-semaglutide-injections"
     },
     "year:remedy-meds:semaglutide-compounded-injection:monthly": {
       "usd": 2388,
@@ -21989,20 +22397,20 @@
         {
           "product": "tirzepatide-compounded-injection",
           "compounded": true,
-          "price_key": "real:obs-2026-12-09-embody-0005",
+          "price_key": "real:obs-2026-12-17-embody-0005",
           "usd": 129,
           "dose": "all doses",
           "plan": "monthly",
-          "checked_at": "2026-12-09"
+          "checked_at": "2026-12-17"
         },
         {
           "product": "semaglutide-compounded-injection",
           "compounded": true,
-          "price_key": "real:obs-2026-12-09-embody-0001",
+          "price_key": "real:obs-2026-12-17-embody-0001",
           "usd": 79,
           "dose": "all doses",
           "plan": "monthly",
-          "checked_at": "2026-12-09"
+          "checked_at": "2026-12-17"
         }
       ]
     },
@@ -22476,19 +22884,19 @@
       "advertised_from": {
         "price_key": "from:shed",
         "usd": 159,
-        "refers_to": "Compounded semaglutide on the 12-month plan, per 28-day cycle; the whole year is prepaid or paid in installments. Month to month it is $199.",
+        "refers_to": "The site menu still says \"From $159/mo\", but no current plan is at that price: the product pages list compounded semaglutide at $129 month to month, or $119 a month on a 2-month plan billed every 2 months.",
         "status": "filled",
-        "checked_at": "2026-12-09"
+        "checked_at": "2026-12-17"
       },
       "real_monthly": [
         {
           "product": "tirzepatide-compounded-injection",
           "compounded": true,
-          "price_key": "real:obs-2026-12-09-shed-0005",
-          "usd": 299,
+          "price_key": "real:obs-2026-12-17-shed-0005",
+          "usd": 149,
           "dose": "all doses",
           "plan": "monthly",
-          "checked_at": "2026-12-09"
+          "checked_at": "2026-12-17"
         },
         {
           "product": "tirzepatide-compounded-oral",
@@ -22509,11 +22917,11 @@
         {
           "product": "semaglutide-compounded-injection",
           "compounded": true,
-          "price_key": "real:obs-2026-12-09-shed-0001",
-          "usd": 199,
+          "price_key": "real:obs-2026-12-17-shed-0001",
+          "usd": 129,
           "dose": "not stated",
           "plan": "monthly",
-          "checked_at": "2026-12-09"
+          "checked_at": "2026-12-17"
         },
         {
           "product": "semaglutide-compounded-oral",

@@ -16,7 +16,7 @@ Compounded drugs are not FDA-approved. The FDA does not review compounded drugs 
 effectiveness or quality. This is price information, not medical advice.
 
 <!-- DATA:START -->
-Data as of 2026-12-15 (latest check in the files). Each price is what the provider charges per month for that drug at the highest dose on the shortest plan it publishes, membership or monthly fees included; first-month offers are not counted. Compounded drugs are not FDA-approved. Some prices hold only under a condition (for example a refill bought within a set window); the review page linked from each row says which.
+Data as of 2026-12-17 (latest check in the files). Each price is what the provider charges per month for that drug at the highest dose on the shortest plan it publishes, membership or monthly fees included; first-month offers are not counted. Compounded drugs are not FDA-approved. Some prices hold only under a condition (for example a refill bought within a set window); the review page linked from each row says which.
 
 ### Lowest month-to-month price per drug
 
@@ -45,17 +45,17 @@ Price per month on the plan shown; a longer plan is usually billed up front.
 | [Direct Meds](<https://priceandsource.com/glp-1/direct-meds-review/>) | Compounded tirzepatide (injection) | $99 | not stated | monthly | 2026-12-14 |
 | [CoreAge Rx](<https://priceandsource.com/glp-1/coreage-review/>) | Compounded tirzepatide (injection) | $124 | all doses | 6-month | 2026-12-09 |
 | [Eden](<https://priceandsource.com/glp-1/eden-review/>) | Compounded tirzepatide (injection) | $129 | all doses | monthly | 2026-12-09 |
-| [Embody](<https://priceandsource.com/glp-1/embody-review/>) | Compounded tirzepatide (injection) | $129 | all doses | monthly | 2026-12-09 |
+| [Embody](<https://priceandsource.com/glp-1/embody-review/>) | Compounded tirzepatide (injection) | $129 | all doses | monthly | 2026-12-17 |
 | [HealthRX](<https://priceandsource.com/glp-1/healthrx-review/>) | Compounded tirzepatide (injection) | $129 | all doses | monthly | 2026-12-15 |
 | [Bodybuilding Health+](<https://priceandsource.com/glp-1/bodybuilding-health-review/>) | Compounded tirzepatide (injection) | $139 | all doses | 1-month | 2026-12-10 |
 | [SkinnyRx](<https://priceandsource.com/glp-1/skinnyrx-review/>) | Compounded tirzepatide (injection) | $148 | not stated | 1-month | 2026-12-10 |
+| [Shed](<https://priceandsource.com/glp-1/shed-review/>) | Compounded tirzepatide (injection) | $149 | all doses | monthly | 2026-12-17 |
 | [bmiMD](<https://priceandsource.com/glp-1/bmimd-review/>) | Compounded tirzepatide (injection) | $179 | all doses | monthly | 2026-12-09 |
 | [Coivas](<https://priceandsource.com/glp-1/coivas-review/>) | Compounded tirzepatide (injection) | $199 | all doses | monthly | 2026-12-09 |
 | [Sprout Health](<https://priceandsource.com/glp-1/sprout-health-review/>) | Compounded tirzepatide (injection) | $199 | all doses | monthly | 2026-12-11 |
 | [Arbor Health](<https://priceandsource.com/glp-1/arbor-review/>) | Compounded tirzepatide (injection) | $249 | not stated | monthly | 2026-12-10 |
 | [Mochi Health](<https://priceandsource.com/glp-1/mochi-review/>) | Compounded tirzepatide (injection) | $278 | 16.6 mg | monthly | 2026-12-09 |
 | [Remedy Meds](<https://priceandsource.com/glp-1/remedy-meds-review/>) | Compounded tirzepatide (injection) | $299 | all doses | monthly | 2026-12-09 |
-| [Shed](<https://priceandsource.com/glp-1/shed-review/>) | Compounded tirzepatide (injection) | $299 | all doses | monthly | 2026-12-09 |
 | [Found](<https://priceandsource.com/glp-1/found-review/>) | Compounded tirzepatide (injection) | $339 | all doses | monthly | 2026-12-09 |
 | [TrimRx](<https://priceandsource.com/glp-1/trimrx-review/>) | Compounded tirzepatide (injection) | $399 | not stated | monthly | 2026-12-09 |
 | [Wellorithm](<https://priceandsource.com/glp-1/wellorithm-review/>) | Compounded tirzepatide (injection) | $399 | 2.5 to 15 mg | monthly | 2026-12-10 |
@@ -64,16 +64,16 @@ Price per month on the plan shown; a longer plan is usually billed up front.
 | [Direct Meds](<https://priceandsource.com/glp-1/direct-meds-review/>) | Compounded semaglutide (injection) | $49 | not stated | monthly | 2026-12-14 |
 | [CoreAge Rx](<https://priceandsource.com/glp-1/coreage-review/>) | Compounded semaglutide (injection) | $69 | all doses | 6-month | 2026-12-09 |
 | [Collective](<https://priceandsource.com/glp-1/collective-review/>) | Compounded semaglutide (injection) | $75.58 | all doses | yearly membership | 2026-12-11 |
-| [Embody](<https://priceandsource.com/glp-1/embody-review/>) | Compounded semaglutide (injection) | $79 | all doses | monthly | 2026-12-09 |
+| [Embody](<https://priceandsource.com/glp-1/embody-review/>) | Compounded semaglutide (injection) | $79 | all doses | monthly | 2026-12-17 |
 | [Eden](<https://priceandsource.com/glp-1/eden-review/>) | Compounded semaglutide (injection) | $99 | all doses | monthly | 2026-12-09 |
 | [HealthRX](<https://priceandsource.com/glp-1/healthrx-review/>) | Compounded semaglutide (injection) | $99 | all doses | monthly | 2026-12-15 |
 | [Bodybuilding Health+](<https://priceandsource.com/glp-1/bodybuilding-health-review/>) | Compounded semaglutide (injection) | $119 | not stated | 1-month | 2026-12-10 |
+| [Shed](<https://priceandsource.com/glp-1/shed-review/>) | Compounded semaglutide (injection) | $129 | not stated | monthly | 2026-12-17 |
 | [bmiMD](<https://priceandsource.com/glp-1/bmimd-review/>) | Compounded semaglutide (injection) | $129 | all doses | monthly | 2026-12-09 |
 | [Coivas](<https://priceandsource.com/glp-1/coivas-review/>) | Compounded semaglutide (injection) | $149 | all doses | monthly | 2026-12-09 |
 | [Sprout Health](<https://priceandsource.com/glp-1/sprout-health-review/>) | Compounded semaglutide (injection) | $149 | all doses | monthly | 2026-12-11 |
 | [Arbor Health](<https://priceandsource.com/glp-1/arbor-review/>) | Compounded semaglutide (injection) | $179 | not stated | monthly | 2026-12-10 |
 | [Remedy Meds](<https://priceandsource.com/glp-1/remedy-meds-review/>) | Compounded semaglutide (injection) | $199 | all doses | monthly | 2026-12-09 |
-| [Shed](<https://priceandsource.com/glp-1/shed-review/>) | Compounded semaglutide (injection) | $199 | not stated | monthly | 2026-12-09 |
 | [Mochi Health](<https://priceandsource.com/glp-1/mochi-review/>) | Compounded semaglutide (injection) | $268 | 6.48 mg | monthly | 2026-12-09 |
 | [Found](<https://priceandsource.com/glp-1/found-review/>) | Compounded semaglutide (injection) | $269 | all doses | monthly | 2026-12-09 |
 | [Wellorithm](<https://priceandsource.com/glp-1/wellorithm-review/>) | Compounded semaglutide (injection) | $299 | 0.25 to 2.4 mg | monthly | 2026-12-10 |
