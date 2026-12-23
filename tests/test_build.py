@@ -65,6 +65,27 @@ class BuildTest(unittest.TestCase):
     def test_cells_are_escaped(self):
         self.assertEqual(build.esc("a|b\nc"), "a\\|b c")
 
+    def test_other_topics_of_the_site_stay_out(self):
+        p = fixture()
+        p["providers"][0]["id"], p["providers"][1]["id"] = "p0", "p1"
+        p["notes"] = ['"real_monthly": a month.', '"kit_price": a set paid once.', "Not medical advice."]
+        p["prices"] = {
+            "real:1": {"usd": 400, "kind": "real_monthly", "provider": "p0"},
+            "real:2": {"usd": 401, "kind": "real_monthly", "provider": "p1"},
+            "kit:1": {"usd": 470, "kind": "kit_price", "provider": "a-veneers-store"},
+        }
+        kept = json.loads(build.glp1_only(json.dumps(p).encode()))
+        self.assertEqual(list(kept["prices"]), ["real:1", "real:2"])
+        self.assertEqual(kept["notes"], ['"real_monthly": a month.', "Not medical advice."])
+        self.assertEqual(kept["providers"], p["providers"])
+
+    def test_a_feed_with_glp1_only_is_kept_byte_for_byte(self):
+        p = fixture()
+        p["providers"][0]["id"], p["providers"][1]["id"] = "p0", "p1"
+        p["notes"], p["prices"] = ["n\u00e9"], {"real:1": {"usd": 400, "kind": "real_monthly", "provider": "p0"}}
+        raw = (json.dumps(p, ensure_ascii=False, indent=2) + "\n").encode()
+        self.assertEqual(build.glp1_only(raw), raw)
+
 
 if __name__ == "__main__":
     unittest.main()

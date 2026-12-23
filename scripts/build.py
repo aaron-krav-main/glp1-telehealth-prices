@@ -49,6 +49,20 @@ def fetch(name: str) -> bytes:
         return r.read()
 
 
+def glp1_only(raw: bytes) -> bytes:
+    """prices.json without the site's other topics: its "providers" list holds GLP-1 providers only,
+    its "prices" hold every topic. Same formatting as the site's file."""
+    doc = json.loads(raw)
+    ids = {p["id"] for p in doc["providers"]}
+    every = doc["prices"]
+    doc["prices"] = {k: v for k, v in every.items() if v["provider"] in ids}
+    if not doc["prices"]:
+        sys.exit("no price belongs to a listed provider: refusing to overwrite")
+    gone = {v["kind"] for v in every.values()} - {v["kind"] for v in doc["prices"].values()}
+    doc["notes"] = [n for n in doc["notes"] if not any(n.startswith(f'"{k}"') for k in gone)]
+    return (json.dumps(doc, ensure_ascii=False, indent=2) + "\n").encode()
+
+
 def comparable(raw: bytes | None, name: str):
     """The file without its build date, so a nightly rebuild alone is not a change."""
     if raw is None:
@@ -168,11 +182,13 @@ def tables(prices: dict, flat: list[dict]) -> str:
 def main() -> None:
     DATA.mkdir(exist_ok=True)
     fresh = {n: fetch(n) for n in FILES}
-    changed = [n for n in FILES
-               if comparable(fresh[n], n) != comparable((DATA / n).read_bytes() if (DATA / n).exists() else None, n)]
     prices = json.loads(fresh["prices.json"])
     if not prices.get("providers"):
         sys.exit("prices.json has no providers: refusing to overwrite")
+    fresh["prices.json"] = glp1_only(fresh["prices.json"])
+    prices = json.loads(fresh["prices.json"])
+    changed = [n for n in FILES
+               if comparable(fresh[n], n) != comparable((DATA / n).read_bytes() if (DATA / n).exists() else None, n)]
     for n, key in (("companies.json", "companies"), ("openapi.json", "openapi")):
         if key not in json.loads(fresh[n]):
             sys.exit(f"{n} has no '{key}': refusing to overwrite")

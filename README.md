@@ -126,9 +126,9 @@ Price per month on the plan shown; a longer plan is usually billed up front.
 | File | What it holds |
 |---|---|
 | [`data/monthly-prices.csv`](data/monthly-prices.csv) | One row per provider and drug: price per month on the provider's shortest plan (which can be longer than a month: see the plan column), dose, check date, link to the provider's review; empty price with a note where none is published |
-| [`data/prices.json`](data/prices.json) | Every price on the site with its kind (monthly, first period, billed up front, advertised, membership fee, 12-month total), dose, plan, source page and check date |
+| [`data/prices.json`](data/prices.json) | Every GLP-1 price on the site with its kind (monthly, first period, billed up front, advertised, membership fee, 12-month total), dose, plan, source page and check date |
 | [`data/companies.json`](data/companies.json) | The company behind each provider: legal entity, pharmacies, states served, FDA warning and untitled letters, each with source and date |
-| [`data/openapi.json`](data/openapi.json) | OpenAPI 3.1 description of both JSON files |
+| [`data/openapi.json`](data/openapi.json) | OpenAPI 3.1 description of the live files, which also cover the site's other topics |
 
 Field meanings and fact statuses (filled, not published, shown only after the medical intake,
 not yet verified): [priceandsource.com/data](https://priceandsource.com/data/). The live files
