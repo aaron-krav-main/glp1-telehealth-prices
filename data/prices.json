@@ -2,8 +2,8 @@
   "site": "Price & Source",
   "url": "https://priceandsource.com",
   "currency": "USD",
-  "generated_on": "2026-12-23",
-  "latest_check": "2026-12-19",
+  "generated_on": "2026-12-26",
+  "latest_check": "2026-12-26",
   "notes": [
     "\"real_monthly\": the ongoing medication price of one observation plus its monthly fees on top (the highest dose on the shortest plan is the price shown as \"what you pay each month\").",
     "\"first_period\": what a provider charges for the first period of a plan that includes the medication.",
@@ -31084,6 +31084,534 @@
       "source_url": "https://try.coreagerx.com/glp1-black-friday-sale?alias=sale",
       "usd": 1494
     },
+    "real:obs-2026-12-26-healthrx-0001": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-26",
+      "provider": "healthrx",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-26-healthrx-0001",
+      "dose": "all doses",
+      "plan": "3-month",
+      "medication_included": true,
+      "source_url": "https://healthrx.com/products/semaglutide",
+      "usd": 189
+    },
+    "first:obs-2026-12-26-healthrx-0001": {
+      "kind": "first_period",
+      "checked_at": "2026-12-26",
+      "provider": "healthrx",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-26-healthrx-0001",
+      "dose": "all doses",
+      "plan": "3-month",
+      "medication_included": true,
+      "source_url": "https://healthrx.com/products/semaglutide",
+      "usd": 189
+    },
+    "upfront:obs-2026-12-26-healthrx-0001": {
+      "kind": "billed_upfront",
+      "checked_at": "2026-12-26",
+      "provider": "healthrx",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-26-healthrx-0001",
+      "dose": "all doses",
+      "plan": "3-month",
+      "medication_included": true,
+      "source_url": "https://healthrx.com/products/semaglutide",
+      "usd": 567
+    },
+    "real:obs-2026-12-26-healthrx-0002": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-26",
+      "provider": "healthrx",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-26-healthrx-0002",
+      "dose": "all doses",
+      "plan": "6-month",
+      "medication_included": true,
+      "source_url": "https://healthrx.com/products/semaglutide",
+      "usd": 179
+    },
+    "first:obs-2026-12-26-healthrx-0002": {
+      "kind": "first_period",
+      "checked_at": "2026-12-26",
+      "provider": "healthrx",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-26-healthrx-0002",
+      "dose": "all doses",
+      "plan": "6-month",
+      "medication_included": true,
+      "source_url": "https://healthrx.com/products/semaglutide",
+      "usd": 179
+    },
+    "upfront:obs-2026-12-26-healthrx-0002": {
+      "kind": "billed_upfront",
+      "checked_at": "2026-12-26",
+      "provider": "healthrx",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-26-healthrx-0002",
+      "dose": "all doses",
+      "plan": "6-month",
+      "medication_included": true,
+      "source_url": "https://healthrx.com/products/semaglutide",
+      "usd": 1074
+    },
+    "real:obs-2026-12-26-healthrx-0003": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-26",
+      "provider": "healthrx",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-26-healthrx-0003",
+      "dose": "all doses",
+      "plan": "12-month",
+      "medication_included": true,
+      "source_url": "https://healthrx.com/products/semaglutide",
+      "usd": 169.08
+    },
+    "first:obs-2026-12-26-healthrx-0003": {
+      "kind": "first_period",
+      "checked_at": "2026-12-26",
+      "provider": "healthrx",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-26-healthrx-0003",
+      "dose": "all doses",
+      "plan": "12-month",
+      "medication_included": true,
+      "source_url": "https://healthrx.com/products/semaglutide",
+      "usd": 169.08
+    },
+    "upfront:obs-2026-12-26-healthrx-0003": {
+      "kind": "billed_upfront",
+      "checked_at": "2026-12-26",
+      "provider": "healthrx",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-26-healthrx-0003",
+      "dose": "all doses",
+      "plan": "12-month",
+      "medication_included": true,
+      "source_url": "https://healthrx.com/products/semaglutide",
+      "usd": 2029
+    },
+    "real:obs-2026-12-26-healthrx-0004": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-26",
+      "provider": "healthrx",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-26-healthrx-0004",
+      "dose": "all doses",
+      "plan": "monthly",
+      "medication_included": true,
+      "source_url": "https://healthrx.com/products/semaglutide",
+      "usd": 199
+    },
+    "first:obs-2026-12-26-healthrx-0004": {
+      "kind": "first_period",
+      "checked_at": "2026-12-26",
+      "provider": "healthrx",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-26-healthrx-0004",
+      "dose": "all doses",
+      "plan": "monthly",
+      "medication_included": true,
+      "source_url": "https://healthrx.com/products/semaglutide",
+      "usd": 199
+    },
+    "real:obs-2026-12-26-healthrx-0005": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-26",
+      "provider": "healthrx",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-26-healthrx-0005",
+      "dose": "all doses",
+      "plan": "3-month",
+      "medication_included": true,
+      "source_url": "https://healthrx.com/products/tirzepatide",
+      "usd": 284
+    },
+    "first:obs-2026-12-26-healthrx-0005": {
+      "kind": "first_period",
+      "checked_at": "2026-12-26",
+      "provider": "healthrx",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-26-healthrx-0005",
+      "dose": "all doses",
+      "plan": "3-month",
+      "medication_included": true,
+      "source_url": "https://healthrx.com/products/tirzepatide",
+      "usd": 284
+    },
+    "upfront:obs-2026-12-26-healthrx-0005": {
+      "kind": "billed_upfront",
+      "checked_at": "2026-12-26",
+      "provider": "healthrx",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-26-healthrx-0005",
+      "dose": "all doses",
+      "plan": "3-month",
+      "medication_included": true,
+      "source_url": "https://healthrx.com/products/tirzepatide",
+      "usd": 852
+    },
+    "real:obs-2026-12-26-healthrx-0006": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-26",
+      "provider": "healthrx",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-26-healthrx-0006",
+      "dose": "all doses",
+      "plan": "6-month",
+      "medication_included": true,
+      "source_url": "https://healthrx.com/products/tirzepatide",
+      "usd": 269
+    },
+    "first:obs-2026-12-26-healthrx-0006": {
+      "kind": "first_period",
+      "checked_at": "2026-12-26",
+      "provider": "healthrx",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-26-healthrx-0006",
+      "dose": "all doses",
+      "plan": "6-month",
+      "medication_included": true,
+      "source_url": "https://healthrx.com/products/tirzepatide",
+      "usd": 269
+    },
+    "upfront:obs-2026-12-26-healthrx-0006": {
+      "kind": "billed_upfront",
+      "checked_at": "2026-12-26",
+      "provider": "healthrx",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-26-healthrx-0006",
+      "dose": "all doses",
+      "plan": "6-month",
+      "medication_included": true,
+      "source_url": "https://healthrx.com/products/tirzepatide",
+      "usd": 1614
+    },
+    "real:obs-2026-12-26-healthrx-0007": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-26",
+      "provider": "healthrx",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-26-healthrx-0007",
+      "dose": "all doses",
+      "plan": "12-month",
+      "medication_included": true,
+      "source_url": "https://healthrx.com/products/tirzepatide",
+      "usd": 254.08
+    },
+    "first:obs-2026-12-26-healthrx-0007": {
+      "kind": "first_period",
+      "checked_at": "2026-12-26",
+      "provider": "healthrx",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-26-healthrx-0007",
+      "dose": "all doses",
+      "plan": "12-month",
+      "medication_included": true,
+      "source_url": "https://healthrx.com/products/tirzepatide",
+      "usd": 254.08
+    },
+    "upfront:obs-2026-12-26-healthrx-0007": {
+      "kind": "billed_upfront",
+      "checked_at": "2026-12-26",
+      "provider": "healthrx",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-26-healthrx-0007",
+      "dose": "all doses",
+      "plan": "12-month",
+      "medication_included": true,
+      "source_url": "https://healthrx.com/products/tirzepatide",
+      "usd": 3049
+    },
+    "real:obs-2026-12-26-healthrx-0008": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-26",
+      "provider": "healthrx",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-26-healthrx-0008",
+      "dose": "all doses",
+      "plan": "monthly",
+      "medication_included": true,
+      "source_url": "https://healthrx.com/products/tirzepatide",
+      "usd": 299
+    },
+    "first:obs-2026-12-26-healthrx-0008": {
+      "kind": "first_period",
+      "checked_at": "2026-12-26",
+      "provider": "healthrx",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-26-healthrx-0008",
+      "dose": "all doses",
+      "plan": "monthly",
+      "medication_included": true,
+      "source_url": "https://healthrx.com/products/tirzepatide",
+      "usd": 299
+    },
+    "real:obs-2026-12-26-trimrx-0001": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-26",
+      "provider": "trimrx",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-26-trimrx-0001",
+      "dose": "not stated",
+      "plan": "monthly",
+      "medication_included": true,
+      "source_url": "https://trimrx.com/weight-loss",
+      "usd": 239
+    },
+    "first:obs-2026-12-26-trimrx-0001": {
+      "kind": "first_period",
+      "checked_at": "2026-12-26",
+      "provider": "trimrx",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-26-trimrx-0001",
+      "dose": "not stated",
+      "plan": "monthly",
+      "medication_included": true,
+      "source_url": "https://trimrx.com/weight-loss",
+      "usd": 239
+    },
+    "real:obs-2026-12-26-trimrx-0004": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-26",
+      "provider": "trimrx",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-26-trimrx-0004",
+      "dose": "not stated",
+      "plan": "3-month",
+      "medication_included": true,
+      "source_url": "https://trimrx.com/weight-loss",
+      "usd": 213
+    },
+    "first:obs-2026-12-26-trimrx-0004": {
+      "kind": "first_period",
+      "checked_at": "2026-12-26",
+      "provider": "trimrx",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-26-trimrx-0004",
+      "dose": "not stated",
+      "plan": "3-month",
+      "medication_included": true,
+      "source_url": "https://trimrx.com/weight-loss",
+      "usd": 213
+    },
+    "upfront:obs-2026-12-26-trimrx-0004": {
+      "kind": "billed_upfront",
+      "checked_at": "2026-12-26",
+      "provider": "trimrx",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-26-trimrx-0004",
+      "dose": "not stated",
+      "plan": "3-month",
+      "medication_included": true,
+      "source_url": "https://trimrx.com/weight-loss",
+      "usd": 639
+    },
+    "real:obs-2026-12-26-trimrx-0005": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-26",
+      "provider": "trimrx",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-26-trimrx-0005",
+      "dose": "not stated",
+      "plan": "6-month",
+      "medication_included": true,
+      "source_url": "https://trimrx.com/weight-loss",
+      "usd": 192
+    },
+    "first:obs-2026-12-26-trimrx-0005": {
+      "kind": "first_period",
+      "checked_at": "2026-12-26",
+      "provider": "trimrx",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-26-trimrx-0005",
+      "dose": "not stated",
+      "plan": "6-month",
+      "medication_included": true,
+      "source_url": "https://trimrx.com/weight-loss",
+      "usd": 192
+    },
+    "upfront:obs-2026-12-26-trimrx-0005": {
+      "kind": "billed_upfront",
+      "checked_at": "2026-12-26",
+      "provider": "trimrx",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-26-trimrx-0005",
+      "dose": "not stated",
+      "plan": "6-month",
+      "medication_included": true,
+      "source_url": "https://trimrx.com/weight-loss",
+      "usd": 1152
+    },
+    "real:obs-2026-12-26-trimrx-0006": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-26",
+      "provider": "trimrx",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-26-trimrx-0006",
+      "dose": "not stated",
+      "plan": "12-month",
+      "medication_included": true,
+      "source_url": "https://trimrx.com/weight-loss",
+      "usd": 147
+    },
+    "first:obs-2026-12-26-trimrx-0006": {
+      "kind": "first_period",
+      "checked_at": "2026-12-26",
+      "provider": "trimrx",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-26-trimrx-0006",
+      "dose": "not stated",
+      "plan": "12-month",
+      "medication_included": true,
+      "source_url": "https://trimrx.com/weight-loss",
+      "usd": 147
+    },
+    "upfront:obs-2026-12-26-trimrx-0006": {
+      "kind": "billed_upfront",
+      "checked_at": "2026-12-26",
+      "provider": "trimrx",
+      "product": "tirzepatide-compounded-injection",
+      "observation": "obs-2026-12-26-trimrx-0006",
+      "dose": "not stated",
+      "plan": "12-month",
+      "medication_included": true,
+      "source_url": "https://trimrx.com/weight-loss",
+      "usd": 1764
+    },
+    "real:obs-2026-12-26-trimrx-0007": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-26",
+      "provider": "trimrx",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-26-trimrx-0007",
+      "dose": "not stated",
+      "plan": "monthly",
+      "medication_included": true,
+      "source_url": "https://trimrx.com/weight-loss",
+      "usd": 179
+    },
+    "first:obs-2026-12-26-trimrx-0007": {
+      "kind": "first_period",
+      "checked_at": "2026-12-26",
+      "provider": "trimrx",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-26-trimrx-0007",
+      "dose": "not stated",
+      "plan": "monthly",
+      "medication_included": true,
+      "source_url": "https://trimrx.com/weight-loss",
+      "usd": 179
+    },
+    "real:obs-2026-12-26-trimrx-0008": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-26",
+      "provider": "trimrx",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-26-trimrx-0008",
+      "dose": "not stated",
+      "plan": "3-month",
+      "medication_included": true,
+      "source_url": "https://trimrx.com/weight-loss",
+      "usd": 149
+    },
+    "first:obs-2026-12-26-trimrx-0008": {
+      "kind": "first_period",
+      "checked_at": "2026-12-26",
+      "provider": "trimrx",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-26-trimrx-0008",
+      "dose": "not stated",
+      "plan": "3-month",
+      "medication_included": true,
+      "source_url": "https://trimrx.com/weight-loss",
+      "usd": 149
+    },
+    "upfront:obs-2026-12-26-trimrx-0008": {
+      "kind": "billed_upfront",
+      "checked_at": "2026-12-26",
+      "provider": "trimrx",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-26-trimrx-0008",
+      "dose": "not stated",
+      "plan": "3-month",
+      "medication_included": true,
+      "source_url": "https://trimrx.com/weight-loss",
+      "usd": 447
+    },
+    "real:obs-2026-12-26-trimrx-0009": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-26",
+      "provider": "trimrx",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-26-trimrx-0009",
+      "dose": "not stated",
+      "plan": "6-month",
+      "medication_included": true,
+      "source_url": "https://trimrx.com/weight-loss",
+      "usd": 127
+    },
+    "first:obs-2026-12-26-trimrx-0009": {
+      "kind": "first_period",
+      "checked_at": "2026-12-26",
+      "provider": "trimrx",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-26-trimrx-0009",
+      "dose": "not stated",
+      "plan": "6-month",
+      "medication_included": true,
+      "source_url": "https://trimrx.com/weight-loss",
+      "usd": 127
+    },
+    "upfront:obs-2026-12-26-trimrx-0009": {
+      "kind": "billed_upfront",
+      "checked_at": "2026-12-26",
+      "provider": "trimrx",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-26-trimrx-0009",
+      "dose": "not stated",
+      "plan": "6-month",
+      "medication_included": true,
+      "source_url": "https://trimrx.com/weight-loss",
+      "usd": 762
+    },
+    "real:obs-2026-12-26-trimrx-0010": {
+      "kind": "real_monthly",
+      "checked_at": "2026-12-26",
+      "provider": "trimrx",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-26-trimrx-0010",
+      "dose": "not stated",
+      "plan": "12-month",
+      "medication_included": true,
+      "source_url": "https://trimrx.com/weight-loss",
+      "usd": 89
+    },
+    "first:obs-2026-12-26-trimrx-0010": {
+      "kind": "first_period",
+      "checked_at": "2026-12-26",
+      "provider": "trimrx",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-26-trimrx-0010",
+      "dose": "not stated",
+      "plan": "12-month",
+      "medication_included": true,
+      "source_url": "https://trimrx.com/weight-loss",
+      "usd": 89
+    },
+    "upfront:obs-2026-12-26-trimrx-0010": {
+      "kind": "billed_upfront",
+      "checked_at": "2026-12-26",
+      "provider": "trimrx",
+      "product": "semaglutide-compounded-injection",
+      "observation": "obs-2026-12-26-trimrx-0010",
+      "dose": "not stated",
+      "plan": "12-month",
+      "medication_included": true,
+      "source_url": "https://trimrx.com/weight-loss",
+      "usd": 1068
+    },
     "from:arbor": {
       "usd": 89,
       "kind": "advertised_from",
@@ -31256,18 +31784,18 @@
       "source_url": "https://goodlifehealth.ai/pricing"
     },
     "from:healthrx": {
-      "usd": 99,
+      "usd": 199,
       "kind": "advertised_from",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-26",
       "provider": "healthrx",
       "product": null,
       "observation": null,
       "source_url": "https://healthrx.com/"
     },
     "from:healthrx:tirzepatide-compounded-injection": {
-      "usd": 129,
+      "usd": 299,
       "kind": "advertised_from",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-26",
       "provider": "healthrx",
       "product": "tirzepatide-compounded-injection",
       "observation": null,
@@ -31429,9 +31957,18 @@
     "from:trimrx": {
       "usd": 89,
       "kind": "advertised_from",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-26",
       "provider": "trimrx",
       "product": null,
+      "observation": null,
+      "source_url": "https://trimrx.com/"
+    },
+    "from:trimrx:tirzepatide-compounded-injection": {
+      "usd": 147,
+      "kind": "advertised_from",
+      "checked_at": "2026-12-26",
+      "provider": "trimrx",
+      "product": "tirzepatide-compounded-injection",
       "observation": null,
       "source_url": "https://trimrx.com/"
     },
@@ -31491,32 +32028,6 @@
         "obs-2026-12-19-embody-0008"
       ],
       "source_url": "https://joinem.co/pages/terms-conditions"
-    },
-    "year:healthrx:tirzepatide-compounded-injection:monthly": {
-      "usd": 1548,
-      "kind": "twelve_month",
-      "checked_at": "2026-12-19",
-      "provider": "healthrx",
-      "product": "tirzepatide-compounded-injection",
-      "observation": null,
-      "plan": "monthly",
-      "parts": [
-        "obs-2026-12-19-healthrx-0008"
-      ],
-      "source_url": "https://healthrx.com/products/tirzepatide"
-    },
-    "year:healthrx:tirzepatide-compounded-injection:12-month": {
-      "usd": 1315,
-      "kind": "twelve_month",
-      "checked_at": "2026-12-19",
-      "provider": "healthrx",
-      "product": "tirzepatide-compounded-injection",
-      "observation": null,
-      "plan": "12-month",
-      "parts": [
-        "obs-2026-12-19-healthrx-0007"
-      ],
-      "source_url": "https://healthrx.com/products/tirzepatide"
     },
     "year:eden:tirzepatide-compounded-injection:monthly": {
       "usd": 1548,
@@ -31661,6 +32172,32 @@
       ],
       "source_url": "https://joinsprouthealth.com/shop/"
     },
+    "year:trimrx:tirzepatide-compounded-injection:monthly": {
+      "usd": 2868,
+      "kind": "twelve_month",
+      "checked_at": "2026-12-26",
+      "provider": "trimrx",
+      "product": "tirzepatide-compounded-injection",
+      "observation": null,
+      "plan": "monthly",
+      "parts": [
+        "obs-2026-12-26-trimrx-0001"
+      ],
+      "source_url": "https://trimrx.com/weight-loss"
+    },
+    "year:trimrx:tirzepatide-compounded-injection:12-month": {
+      "usd": 1764,
+      "kind": "twelve_month",
+      "checked_at": "2026-12-26",
+      "provider": "trimrx",
+      "product": "tirzepatide-compounded-injection",
+      "observation": null,
+      "plan": "12-month",
+      "parts": [
+        "obs-2026-12-26-trimrx-0006"
+      ],
+      "source_url": "https://trimrx.com/weight-loss"
+    },
     "year:arbor:tirzepatide-compounded-injection:monthly": {
       "usd": 2988,
       "kind": "twelve_month",
@@ -31752,6 +32289,32 @@
       ],
       "source_url": "https://joinmochi.com/medications/compounded-tirzepatide"
     },
+    "year:healthrx:tirzepatide-compounded-injection:monthly": {
+      "usd": 3588,
+      "kind": "twelve_month",
+      "checked_at": "2026-12-26",
+      "provider": "healthrx",
+      "product": "tirzepatide-compounded-injection",
+      "observation": null,
+      "plan": "monthly",
+      "parts": [
+        "obs-2026-12-26-healthrx-0008"
+      ],
+      "source_url": "https://healthrx.com/products/tirzepatide"
+    },
+    "year:healthrx:tirzepatide-compounded-injection:12-month": {
+      "usd": 3049,
+      "kind": "twelve_month",
+      "checked_at": "2026-12-26",
+      "provider": "healthrx",
+      "product": "tirzepatide-compounded-injection",
+      "observation": null,
+      "plan": "12-month",
+      "parts": [
+        "obs-2026-12-26-healthrx-0007"
+      ],
+      "source_url": "https://healthrx.com/products/tirzepatide"
+    },
     "year:remedy-meds:tirzepatide-compounded-injection:monthly": {
       "usd": 3588,
       "kind": "twelve_month",
@@ -31804,19 +32367,6 @@
       ],
       "source_url": "https://wellorithm.com/pricing"
     },
-    "year:trimrx:tirzepatide-compounded-injection:monthly": {
-      "usd": 4738,
-      "kind": "twelve_month",
-      "checked_at": "2026-12-19",
-      "provider": "trimrx",
-      "product": "tirzepatide-compounded-injection",
-      "observation": null,
-      "plan": "monthly",
-      "parts": [
-        "obs-2026-12-19-trimrx-0001"
-      ],
-      "source_url": "https://trimrx.com/terms-and-conditions"
-    },
     "year:lillydirect:zepbound:monthly": {
       "usd": 5188,
       "kind": "twelve_month",
@@ -31864,19 +32414,6 @@
       ],
       "source_url": "https://ro.co/weight-loss/pricing/"
     },
-    "year:trimrx:zepbound:monthly": {
-      "usd": 16788,
-      "kind": "twelve_month",
-      "checked_at": "2026-12-19",
-      "provider": "trimrx",
-      "product": "zepbound",
-      "observation": null,
-      "plan": "monthly",
-      "parts": [
-        "obs-2026-12-19-trimrx-0003"
-      ],
-      "source_url": "https://trimrx.com/terms-and-conditions"
-    },
     "year:eden:mounjaro:monthly": {
       "usd": 16788,
       "kind": "twelve_month",
@@ -31917,7 +32454,7 @@
       "source_url": "https://www.collective.org/holistic-weight-loss"
     },
     "year:coreage:tirzepatide-compounded-injection:6-month": {
-      "usd": 1491,
+      "usd": 2988,
       "kind": "twelve_month",
       "checked_at": "2026-12-19",
       "provider": "coreage",
@@ -31925,7 +32462,7 @@
       "observation": null,
       "plan": "6-month",
       "parts": [
-        "obs-2026-12-19-coreage-0002"
+        "obs-2026-12-19-coreage-0004"
       ],
       "source_url": "https://try.coreagerx.com/glp1-black-friday-sale?alias=sale"
     },
@@ -31967,32 +32504,6 @@
         "obs-2026-12-19-embody-0004"
       ],
       "source_url": "https://joinem.co/pages/terms-conditions"
-    },
-    "year:healthrx:semaglutide-compounded-injection:monthly": {
-      "usd": 1188,
-      "kind": "twelve_month",
-      "checked_at": "2026-12-19",
-      "provider": "healthrx",
-      "product": "semaglutide-compounded-injection",
-      "observation": null,
-      "plan": "monthly",
-      "parts": [
-        "obs-2026-12-19-healthrx-0004"
-      ],
-      "source_url": "https://healthrx.com/products/semaglutide"
-    },
-    "year:healthrx:semaglutide-compounded-injection:12-month": {
-      "usd": 1009,
-      "kind": "twelve_month",
-      "checked_at": "2026-12-19",
-      "provider": "healthrx",
-      "product": "semaglutide-compounded-injection",
-      "observation": null,
-      "plan": "12-month",
-      "parts": [
-        "obs-2026-12-19-healthrx-0003"
-      ],
-      "source_url": "https://healthrx.com/products/semaglutide"
     },
     "year:eden:semaglutide-compounded-injection:monthly": {
       "usd": 1188,
@@ -32111,6 +32622,32 @@
       ],
       "source_url": "https://joinsprouthealth.com/shop/"
     },
+    "year:trimrx:semaglutide-compounded-injection:monthly": {
+      "usd": 2148,
+      "kind": "twelve_month",
+      "checked_at": "2026-12-26",
+      "provider": "trimrx",
+      "product": "semaglutide-compounded-injection",
+      "observation": null,
+      "plan": "monthly",
+      "parts": [
+        "obs-2026-12-26-trimrx-0007"
+      ],
+      "source_url": "https://trimrx.com/weight-loss"
+    },
+    "year:trimrx:semaglutide-compounded-injection:12-month": {
+      "usd": 1068,
+      "kind": "twelve_month",
+      "checked_at": "2026-12-26",
+      "provider": "trimrx",
+      "product": "semaglutide-compounded-injection",
+      "observation": null,
+      "plan": "12-month",
+      "parts": [
+        "obs-2026-12-26-trimrx-0010"
+      ],
+      "source_url": "https://trimrx.com/weight-loss"
+    },
     "year:arbor:semaglutide-compounded-injection:monthly": {
       "usd": 2148,
       "kind": "twelve_month",
@@ -32136,6 +32673,32 @@
         "obs-2026-12-19-arbor-0004"
       ],
       "source_url": "https://startarbor.com/"
+    },
+    "year:healthrx:semaglutide-compounded-injection:monthly": {
+      "usd": 2388,
+      "kind": "twelve_month",
+      "checked_at": "2026-12-26",
+      "provider": "healthrx",
+      "product": "semaglutide-compounded-injection",
+      "observation": null,
+      "plan": "monthly",
+      "parts": [
+        "obs-2026-12-26-healthrx-0004"
+      ],
+      "source_url": "https://healthrx.com/products/semaglutide"
+    },
+    "year:healthrx:semaglutide-compounded-injection:12-month": {
+      "usd": 2029,
+      "kind": "twelve_month",
+      "checked_at": "2026-12-26",
+      "provider": "healthrx",
+      "product": "semaglutide-compounded-injection",
+      "observation": null,
+      "plan": "12-month",
+      "parts": [
+        "obs-2026-12-26-healthrx-0003"
+      ],
+      "source_url": "https://healthrx.com/products/semaglutide"
     },
     "year:remedy-meds:semaglutide-compounded-injection:monthly": {
       "usd": 2388,
@@ -32349,19 +32912,6 @@
       ],
       "source_url": "https://ro.co/weight-loss/pricing/"
     },
-    "year:trimrx:ozempic:monthly": {
-      "usd": 15588,
-      "kind": "twelve_month",
-      "checked_at": "2026-12-19",
-      "provider": "trimrx",
-      "product": "ozempic",
-      "observation": null,
-      "plan": "monthly",
-      "parts": [
-        "obs-2026-12-19-trimrx-0002"
-      ],
-      "source_url": "https://trimrx.com/terms-and-conditions"
-    },
     "year:eden:ozempic:monthly": {
       "usd": 16788,
       "kind": "twelve_month",
@@ -32388,19 +32938,6 @@
       ],
       "source_url": "https://www.eden.health/treatment/wegovy"
     },
-    "year:coreage:semaglutide-compounded-injection:6-month": {
-      "usd": 831,
-      "kind": "twelve_month",
-      "checked_at": "2026-12-19",
-      "provider": "coreage",
-      "product": "semaglutide-compounded-injection",
-      "observation": null,
-      "plan": "6-month",
-      "parts": [
-        "obs-2026-12-19-coreage-0001"
-      ],
-      "source_url": "https://try.coreagerx.com/glp1-black-friday-sale?alias=sale"
-    },
     "year:collective:semaglutide-compounded-injection:yearly membership": {
       "usd": 906.96,
       "kind": "twelve_month",
@@ -32413,6 +32950,19 @@
         "obs-2026-12-19-collective-0001"
       ],
       "source_url": "https://www.collective.org/holistic-weight-loss"
+    },
+    "year:coreage:semaglutide-compounded-injection:6-month": {
+      "usd": 1668,
+      "kind": "twelve_month",
+      "checked_at": "2026-12-19",
+      "provider": "coreage",
+      "product": "semaglutide-compounded-injection",
+      "observation": null,
+      "plan": "6-month",
+      "parts": [
+        "obs-2026-12-19-coreage-0003"
+      ],
+      "source_url": "https://try.coreagerx.com/glp1-black-friday-sale?alias=sale"
     },
     "year:lillydirect:foundayo:monthly": {
       "usd": 3188,
@@ -32609,8 +33159,8 @@
         {
           "product": "tirzepatide-compounded-injection",
           "compounded": true,
-          "price_key": "real:obs-2026-12-19-coreage-0002",
-          "usd": 124,
+          "price_key": "real:obs-2026-12-19-coreage-0004",
+          "usd": 249,
           "dose": "all doses",
           "plan": "6-month",
           "checked_at": "2026-12-19"
@@ -32618,8 +33168,8 @@
         {
           "product": "semaglutide-compounded-injection",
           "compounded": true,
-          "price_key": "real:obs-2026-12-19-coreage-0001",
-          "usd": 69,
+          "price_key": "real:obs-2026-12-19-coreage-0003",
+          "usd": 139,
           "dose": "all doses",
           "plan": "6-month",
           "checked_at": "2026-12-19"
@@ -32883,29 +33433,29 @@
       "review_url": "https://priceandsource.com/glp-1/healthrx-review/",
       "advertised_from": {
         "price_key": "from:healthrx",
-        "usd": 99,
-        "refers_to": "Compounded semaglutide injection, month to month, the same price every month at any dose. Compounded tirzepatide is $129 a month the same way.",
+        "usd": 199,
+        "refers_to": "Compounded semaglutide injection, month to month, the same price every month at any dose. Compounded tirzepatide is $299 a month the same way.",
         "status": "filled",
-        "checked_at": "2026-12-19"
+        "checked_at": "2026-12-26"
       },
       "real_monthly": [
         {
           "product": "tirzepatide-compounded-injection",
           "compounded": true,
-          "price_key": "real:obs-2026-12-19-healthrx-0008",
-          "usd": 129,
+          "price_key": "real:obs-2026-12-26-healthrx-0008",
+          "usd": 299,
           "dose": "all doses",
           "plan": "monthly",
-          "checked_at": "2026-12-19"
+          "checked_at": "2026-12-26"
         },
         {
           "product": "semaglutide-compounded-injection",
           "compounded": true,
-          "price_key": "real:obs-2026-12-19-healthrx-0004",
-          "usd": 99,
+          "price_key": "real:obs-2026-12-26-healthrx-0004",
+          "usd": 199,
           "dose": "all doses",
           "plan": "monthly",
-          "checked_at": "2026-12-19"
+          "checked_at": "2026-12-26"
         }
       ]
     },
@@ -33380,37 +33930,28 @@
       "advertised_from": {
         "price_key": "from:trimrx",
         "usd": 89,
-        "refers_to": "Home page \"Starting at $89\" for the GLP-1 program; not tied to a plan length, dose or first month. Terms price the same program at $199 first month and $299 after.",
-        "status": "conflict",
-        "checked_at": "2026-12-19"
+        "refers_to": "Compounded semaglutide on the 12-month plan, $1,068 paid up front. Month to month it is $179.",
+        "status": "filled",
+        "checked_at": "2026-12-26"
       },
       "real_monthly": [
         {
           "product": "tirzepatide-compounded-injection",
           "compounded": true,
-          "price_key": "real:obs-2026-12-19-trimrx-0001",
-          "usd": 399,
+          "price_key": "real:obs-2026-12-26-trimrx-0001",
+          "usd": 239,
           "dose": "not stated",
           "plan": "monthly",
-          "checked_at": "2026-12-19"
+          "checked_at": "2026-12-26"
         },
         {
-          "product": "zepbound",
-          "compounded": false,
-          "price_key": "real:obs-2026-12-19-trimrx-0003",
-          "usd": 1399,
+          "product": "semaglutide-compounded-injection",
+          "compounded": true,
+          "price_key": "real:obs-2026-12-26-trimrx-0007",
+          "usd": 179,
           "dose": "not stated",
           "plan": "monthly",
-          "checked_at": "2026-12-19"
-        },
-        {
-          "product": "ozempic",
-          "compounded": false,
-          "price_key": "real:obs-2026-12-19-trimrx-0002",
-          "usd": 1299,
-          "dose": "not stated",
-          "plan": "monthly",
-          "checked_at": "2026-12-19"
+          "checked_at": "2026-12-26"
         }
       ]
     },
